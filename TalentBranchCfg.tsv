@@ -1,0 +1,13 @@
+S_INT_id	S_STR_name	S_STR_icon_key
+s	s	s
+int	string	string
+CfgID	Name	IconKey
+id	name	icon_key
+		
+流派ID	流派名称	流派图标键
+		
+		
+0	破军	sword
+1	御灵	jade_spiral
+2	守御	shield
+3	身法	speed

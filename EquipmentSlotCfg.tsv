@@ -1,0 +1,15 @@
+S_INT_id	S_STR_name	S_STR_icon_key
+s	s	s
+int	string	string
+CfgID	Name	IconKey
+id	name	icon_key
+		
+槽位ID	槽位名称	槽位图标键
+		
+		
+1	灵剑	sword
+2	仙冠	crown
+3	法袍	robe
+4	护腕	bracers
+5	玉佩	jade_pendant
+6	云履	boots

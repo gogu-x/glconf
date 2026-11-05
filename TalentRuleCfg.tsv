@@ -1,0 +1,10 @@
+S_INT_id	S_INT_base_points	S_INT_level_point_start	S_INT_points_per_level	S_INT_points_per_breakthrough	S_INT_max_points
+s	s	s	s	s	s
+int	int	int	int	int	int
+CfgID	BasePoints	LevelPointStart	PointsPerLevel	PointsPerBreakthrough	MaxPoints
+id	base_points	level_point_start	points_per_level	points_per_breakthrough	max_points
+					
+天赋点规则ID	初始天赋点数	超出此等级后开始获得等级点数	每提升一级增加点数	每突破一级增加点数	可获得总点数上限
+					
+					
+1	6	1	1	1	92

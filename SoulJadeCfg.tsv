@@ -1,0 +1,19 @@
+S_INT_id	S_STR_name	S_STR_rarity	S_STR_icon_key	S_INT_initial_attribute	S_INT_initial_permille
+s	s	s	s	s	s
+int	string	string	string	int	int
+CfgID	Name	Rarity	IconKey	InitialAttribute	InitialPermille
+id	name	rarity	icon_key	initial_attribute	initial_permille
+					
+魂玉定义ID	魂玉名称	魂玉品质显示	魂玉图集中的图标键	首次发放主词条属性，1生命2攻击3防御4速度	首次发放主词条千分比数值
+					
+					
+1	烈阳·破阵	神品	soul_jade_00	2	12
+2	贯日·长弓	神品	soul_jade_01	2	12
+3	玄武·磐石	极品	soul_jade_02	3	12
+4	苍狼·疾步	极品	soul_jade_03	4	12
+5	赤霄·无妄	神品	soul_jade_04	2	12
+6	伏龙·裂空	极品	soul_jade_05	3	12
+7	寒雪·凝霜	极品	soul_jade_06	4	12
+8	青莲·回生	极品	soul_jade_07	1	12
+9	紫霄·惊雷	神品	soul_jade_08	2	12
+10	金乌·焚天	神品	soul_jade_09	1	12
