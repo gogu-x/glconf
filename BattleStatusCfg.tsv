@@ -1,109 +1,109 @@
-C_INT_id	C_INT_kind	C_INT_duration_turns	C_LONG_potency	C_ARR_modifier
-s	s	s	s	s
-int	int	int	long	TypIDVal[]
-CfgID	Kind	DurationTurns	Potency	Modifier
-id	kind	duration_turns	potency	modifier
-				TypIDVal_P_cspb
-状态配置 ID	状态类型	持续行动次数	DOT 或 HOT 数值	attribute modifiers (Typ=battle_attribute; IDs 1..4=max_hp/attack/defense/speed)
+C_INT_id	C_INT_kind	C_INT_duration_turns	C_LONG_potency	C_ARR_modifier	C_LONG_duration_ms	C_LONG_interval_ms
+s	s	s	s	s	s	s
+int	int	int	long	TypIDVal[]	long	long
+CfgID	Kind	DurationTurns	Potency	Modifier	DurationMS	IntervalMS
+id	kind	duration_turns	potency	modifier	duration_ms	interval_ms
+				TypIDVal_P_cspb	""	""
+状态配置 ID	状态类型	持续行动次数	DOT 或 HOT 数值	attribute modifiers (Typ=battle_attribute; IDs 1..4=max_hp/attack/defense/speed)	持续毫秒数，零表示按回合	周期毫秒数，非周期效果填零
 
 
-1	1	2	0	[]
-2	2	2	0	[]
-3	3	2	8	[]
-4	4	3	14	[]
-5	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":12,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"
-6	1	2	0	[]
-7	2	2	0	[]
-8	3	3	10	[]
-9	4	3	18	[]
-10	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"
-11	1	2	0	[]
-12	2	2	0	[]
-13	3	2	5	[]
-14	4	3	10	[]
-15	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-8,""pro"":0}]"
-16	1	2	0	[]
-17	2	2	0	[]
-18	3	3	14	[]
-19	4	3	22	[]
-20	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":12,""pro"":0}]"
-21	1	2	0	[]
-22	2	2	0	[]
-23	3	2	11	[]
-24	4	3	17	[]
-25	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":17,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"
-26	1	2	0	[]
-27	2	2	0	[]
-28	3	3	13	[]
-29	4	3	23	[]
-30	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"
-31	1	2	0	[]
-32	2	2	0	[]
-33	3	2	7	[]
-34	4	3	13	[]
-35	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-11,""pro"":0}]"
-36	1	2	0	[]
-37	2	2	0	[]
-38	3	3	17	[]
-39	4	3	27	[]
-40	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":16,""pro"":0}]"
-41	1	2	0	[]
-42	2	2	0	[]
-43	3	2	14	[]
-44	4	3	20	[]
-45	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":22,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"
-46	1	2	0	[]
-47	2	2	0	[]
-48	3	3	16	[]
-49	4	3	28	[]
-50	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"
-51	1	2	0	[]
-52	2	2	0	[]
-53	3	2	9	[]
-54	4	3	16	[]
-55	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-14,""pro"":0}]"
-56	1	2	0	[]
-57	2	2	0	[]
-58	3	3	20	[]
-59	4	3	32	[]
-60	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":20,""pro"":0}]"
-61	1	2	0	[]
-62	2	2	0	[]
-63	3	2	17	[]
-64	4	3	23	[]
-65	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":27,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"
-66	1	2	0	[]
-67	2	2	0	[]
-68	3	3	19	[]
-69	4	3	33	[]
-70	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"
-71	1	2	0	[]
-72	2	2	0	[]
-73	3	2	11	[]
-74	4	3	19	[]
-75	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-17,""pro"":0}]"
-76	1	2	0	[]
-77	2	2	0	[]
-78	3	3	23	[]
-79	4	3	37	[]
-80	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":24,""pro"":0}]"
-81	1	2	0	[]
-82	2	2	0	[]
-83	3	2	20	[]
-84	4	3	26	[]
-85	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":32,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"
-86	1	2	0	[]
-87	2	2	0	[]
-88	3	3	22	[]
-89	4	3	38	[]
-90	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"
-91	1	2	0	[]
-92	2	2	0	[]
-93	3	2	13	[]
-94	4	3	22	[]
-95	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-20,""pro"":0}]"
-96	1	2	0	[]
-97	2	2	0	[]
-98	3	3	26	[]
-99	4	3	42	[]
-100	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":28,""pro"":0}]"
+1	1	2	0	[]	0	0
+2	2	2	0	[]	0	0
+3	3	2	8	[]	0	0
+4	4	3	14	[]	0	0
+5	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":12,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"	0	0
+6	1	2	0	[]	0	0
+7	2	2	0	[]	0	0
+8	3	3	10	[]	0	0
+9	4	3	18	[]	0	0
+10	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"	0	0
+11	1	2	0	[]	0	0
+12	2	2	0	[]	0	0
+13	3	2	5	[]	0	0
+14	4	3	10	[]	0	0
+15	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-8,""pro"":0}]"	0	0
+16	1	2	0	[]	0	0
+17	2	2	0	[]	0	0
+18	3	3	14	[]	0	0
+19	4	3	22	[]	0	0
+20	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":12,""pro"":0}]"	0	0
+21	1	2	0	[]	0	0
+22	2	2	0	[]	0	0
+23	3	2	11	[]	0	0
+24	4	3	17	[]	0	0
+25	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":17,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"	0	0
+26	1	2	0	[]	0	0
+27	2	2	0	[]	0	0
+28	3	3	13	[]	0	0
+29	4	3	23	[]	0	0
+30	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"	0	0
+31	1	2	0	[]	0	0
+32	2	2	0	[]	0	0
+33	3	2	7	[]	0	0
+34	4	3	13	[]	0	0
+35	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-11,""pro"":0}]"	0	0
+36	1	2	0	[]	0	0
+37	2	2	0	[]	0	0
+38	3	3	17	[]	0	0
+39	4	3	27	[]	0	0
+40	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":16,""pro"":0}]"	0	0
+41	1	2	0	[]	0	0
+42	2	2	0	[]	0	0
+43	3	2	14	[]	0	0
+44	4	3	20	[]	0	0
+45	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":22,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"	0	0
+46	1	2	0	[]	0	0
+47	2	2	0	[]	0	0
+48	3	3	16	[]	0	0
+49	4	3	28	[]	0	0
+50	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"	0	0
+51	1	2	0	[]	0	0
+52	2	2	0	[]	0	0
+53	3	2	9	[]	0	0
+54	4	3	16	[]	0	0
+55	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-14,""pro"":0}]"	0	0
+56	1	2	0	[]	0	0
+57	2	2	0	[]	0	0
+58	3	3	20	[]	0	0
+59	4	3	32	[]	0	0
+60	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":20,""pro"":0}]"	0	0
+61	1	2	0	[]	0	0
+62	2	2	0	[]	0	0
+63	3	2	17	[]	0	0
+64	4	3	23	[]	0	0
+65	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":27,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"	0	0
+66	1	2	0	[]	0	0
+67	2	2	0	[]	0	0
+68	3	3	19	[]	0	0
+69	4	3	33	[]	0	0
+70	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"	0	0
+71	1	2	0	[]	0	0
+72	2	2	0	[]	0	0
+73	3	2	11	[]	0	0
+74	4	3	19	[]	0	0
+75	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-17,""pro"":0}]"	0	0
+76	1	2	0	[]	0	0
+77	2	2	0	[]	0	0
+78	3	3	23	[]	0	0
+79	4	3	37	[]	0	0
+80	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":24,""pro"":0}]"	0	0
+81	1	2	0	[]	0	0
+82	2	2	0	[]	0	0
+83	3	2	20	[]	0	0
+84	4	3	26	[]	0	0
+85	5	3	0	"[{""typ"":""battle_attribute"",""id"":2,""val"":32,""pro"":0},{""typ"":""battle_attribute"",""id"":4,""val"":12,""pro"":0}]"	0	0
+86	1	2	0	[]	0	0
+87	2	2	0	[]	0	0
+88	3	3	22	[]	0	0
+89	4	3	38	[]	0	0
+90	5	2	0	"[{""typ"":""battle_attribute"",""id"":4,""val"":-12,""pro"":0}]"	0	0
+91	1	2	0	[]	0	0
+92	2	2	0	[]	0	0
+93	3	2	13	[]	0	0
+94	4	3	22	[]	0	0
+95	5	2	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":-20,""pro"":0}]"	0	0
+96	1	2	0	[]	0	0
+97	2	2	0	[]	0	0
+98	3	3	26	[]	0	0
+99	4	3	42	[]	0	0
+100	5	3	0	"[{""typ"":""battle_attribute"",""id"":3,""val"":28,""pro"":0}]"	0	0
