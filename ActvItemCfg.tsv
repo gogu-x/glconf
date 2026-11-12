@@ -1,0 +1,11 @@
+S_INT_id	S_INT_group_id	S_STR_name	S_INT_scope	S_INT_expire_policy
+s	s	s	s	s
+int	int	string	int	int
+CfgID	GroupID	Name	Scope	ExpirePolicy
+id	group_id	name	scope	expire_policy
+				
+配置编号，表内唯一且大于零	归属活动道具组，同一期主活动及关联商店共用余额	道具名称	道具归属：1=主活动实例期次，不跨期继承	过期策略：1=主活动及关联商店全部关闭后清除
+				
+				
+1000301	1000003	活动抽奖券	1	1
+1000302	1000003	活动兑换币	1	1

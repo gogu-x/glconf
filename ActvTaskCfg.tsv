@@ -1,0 +1,13 @@
+S_INT_id	S_INT_group_id	S_STR_name	S_INT_goal_type	S_ARR_goal_params	S_LNG_target	S_INT_reset_type	S_INT_reward_group_id	S_INT_sort
+s	s	s	s	s	s	s	s	s
+int	int	string	int	int[]	long	int	int	int
+CfgID	GroupID	Name	GoalType	GoalParams	Target	ResetType	RewardGroupID	Sort
+id	group_id	name	goal_type	goal_params	target	reset_type	reward_group_id	sort
+								
+配置编号，表内唯一且大于零	任务组编号	任务名称	目标类型：1=有效登录天数；2=成功抽奖次数；3=成功兑换份数；待业务注册处理器	目标条件：类型1为空；类型2为奖池ID列表；类型3为商品ID列表；空列表表示本主活动范围内全部	目标值，必须大于零	重置类型：0=本期累计；1=服务器本地每日00点	关联 ActvRewardCfg.group_id，手动领取且每个任务周期只能领取一次	展示顺序
+								
+								
+10003001	1000003	每日登录	1	[]	1	1	100031	1
+10003002	1000003	每日抽奖三次	2	[1000003]	3	1	100032	2
+10003003	1000003	累计登录三天	1	[]	3	0	100033	3
+10003004	1000003	累计抽奖十次	2	[1000003]	10	0	100034	4

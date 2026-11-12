@@ -1,0 +1,10 @@
+S_INT_id	S_INT_task_group_id	S_INT_lottery_pool_id	S_INT_shop_actv_cfg_id	S_INT_item_group_id	S_INT_unclaimed_daily_policy
+s	s	s	s	s	s
+int	int	int	int	int	int
+CfgID	TaskGroupID	LotteryPoolID	ShopActvCfgID	ItemGroupID	UnclaimedDailyPolicy
+id	task_group_id	lottery_pool_id	shop_actv_cfg_id	item_group_id	unclaimed_daily_policy
+					
+配置编号，表内唯一且大于零	关联 ActvTaskCfg.group_id	关联 ActvLotteryPoolCfg.id	关联商店 ActvOnlineCfg.id	本期活动道具组，关联 ActvItemCfg.group_id	每日任务未领奖处理：1=零点清除；后续新增枚举需代码支持
+					
+					
+1000003	1000003	1000003	1000004	1000003	1

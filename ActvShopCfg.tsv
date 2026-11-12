@@ -1,0 +1,10 @@
+S_INT_id	S_INT_goods_group_id	S_LNG_close_delay
+s	s	s
+int	int	long
+CfgID	GoodsGroupID	CloseDelay
+id	goods_group_id	close_delay
+		
+配置编号，表内唯一且大于零	关联 ActvShopGoodsCfg.group_id	主活动结束后继续开放的秒数，0表示同时关闭；与主活动同期开启
+		
+		
+1000004	1000004	86400

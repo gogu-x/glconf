@@ -1,0 +1,10 @@
+S_INT_id	S_INT_cost_item_id	S_LNG_cost_count	S_ARR_draw_counts	S_INT_reward_group_id	S_INT_draw_mode
+s	s	s	s	s	s
+int	int	long	int[]	int	int
+CfgID	CostItemID	CostCount	DrawCounts	RewardGroupID	DrawMode
+id	cost_item_id	cost_count	draw_counts	reward_group_id	draw_mode
+					
+配置编号，表内唯一且大于零	每次抽奖消耗的 ActvItemCfg.id	单次抽奖消耗数量，批量抽奖按次数乘算	允许的单次请求抽奖次数，正数且不重复	关联 ActvLotteryRewardCfg.group_id	抽奖模式：1=每次独立加权抽取，抽后不移除，无保底
+					
+					
+1000003	1000301	1	[1,10]	1000003	1

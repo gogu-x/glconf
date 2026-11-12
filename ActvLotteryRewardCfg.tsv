@@ -1,0 +1,12 @@
+S_INT_id	S_INT_group_id	S_INT_weight	S_INT_reward_group_id
+s	s	s	s
+int	int	int	int
+CfgID	GroupID	Weight	RewardGroupID
+id	group_id	weight	reward_group_id
+			
+配置编号，表内唯一且大于零	奖池条目组编号	正整数权重，概率=本条权重/组内总权重	关联 ActvRewardCfg.group_id，抽中时发放整组奖励
+			
+			
+10004001	1000003	7000	100041
+10004002	1000003	2500	100042
+10004003	1000003	500	100043
