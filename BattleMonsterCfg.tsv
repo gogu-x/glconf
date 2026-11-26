@@ -1,10 +1,10 @@
-C_INT_id	C_LONG_max_hp	C_LONG_attack	C_LONG_defense	C_LONG_speed	C_INT_basic_skill_id	C_ARR_active_skill_ids	C_ARR_initial_status_ids	C_ARR_ai_skill_sequence	C_INT_ai_first_delay_ticks	C_ARR_ai_cast_rules
+C_INT_id	C_LONG_max_hp	C_LONG_attack	C_LONG_defense	C_LONG_speed	C_INT_basic_skill_id	C_ARR_active_skill_ids	C_ARR_initial_status_ids	C_ARR_ai_skill_sequence	C_INT_ai_first_delay_ms	C_ARR_ai_cast_rules
 s	s	s	s	s	s	s	s	s	s	s
 int	long	long	long	long	int	int[]	int[]	int[]	int	TypIDVal[]
-CfgID	MaxHP	Attack	Defense	Speed	BasicSkillID	ActiveSkillIDs	InitialStatusIDs	AISkillSequence	AIFirstDelayTicks	AICastRules
-id	max_hp	attack	defense	speed	basic_skill_id	active_skill_ids	initial_status_ids	ai_skill_sequence	ai_first_delay_ticks	ai_cast_rules
+CfgID	MaxHP	Attack	Defense	Speed	BasicSkillID	ActiveSkillIDs	InitialStatusIDs	AISkillSequence	AIFirstDelayMS	AICastRules
+id	max_hp	attack	defense	speed	basic_skill_id	active_skill_ids	initial_status_ids	ai_skill_sequence	ai_first_delay_ms	ai_cast_rules
 										TypIDVal_P_cspb
-怪物配置 ID	基础最大生命	基础攻击	基础防御	基础速度	普攻技能 ID	主动技能 ID	初始状态 ID	机器人循环出招顺序，填写普攻或已携带的主动技能编号	机器人首次出手延迟（逻辑帧），0 表示开场即可行动	施法规则按顺序匹配：Typ 条件，ID 技能，Val 血量千分比或敌人数
+怪物配置 ID	基础最大生命	基础攻击	基础防御	基础速度	普攻技能 ID	主动技能 ID	初始状态 ID	机器人循环出招顺序，填写普攻或已携带的主动技能编号	机器人首次出手延迟（逻辑毫秒），0 表示开场即可行动	施法规则按顺序匹配：Typ 条件，ID 技能，Val 血量千分比或敌人数
 
 
 1	830	84	37	110	11	[3]	[]	[11,3]	0	[]
