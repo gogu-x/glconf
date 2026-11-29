@@ -107,3 +107,4 @@ id	cooldown	target_rule	effects
 98	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":650},{""typ"":""battle_status"",""id"":98,""val"":0,""pro"":0}]"
 99	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":20,""pro"":550},{""typ"":""battle_status"",""id"":99,""val"":0,""pro"":0}]"
 100	6	4	"[{""typ"":""battle_status"",""id"":100,""val"":0,""pro"":0}]"
+101	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750}]"
