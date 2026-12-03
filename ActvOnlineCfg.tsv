@@ -1,13 +1,13 @@
-S_INT_id	A_INT_content_id	S_BOL_available	A_INT_tab	C_INT_new_tab	A_INT_type	A_INT_across_server_group	S_ARR_server_groups	S_INT_trigger_type	S_STR_trigger_val	S_BOL_reopen	S_STR_open_day_limit	S_STR_trigger_rept	S_STR_forecast_before_start	S_STR_duration	S_STR_close_after_end	S_INT_special_type	S_STR_special_val	S_INT_level_condition	S_INT_level_val
-s	cs	s	cs	c	cs	cs	s	s	s	s	s	s	s	s	s	s	s	s	s
-int	int	bool	int	int	int	int	int[]	int	string	bool	string	string	string	string	string	int	string	int	int
-ID	ContentID	Available	Tab	NewTab	Type	AcrossServerGroup	ServerGroups	TriggerType	TriggerVal	Reopen	OpenDayLimit	TriggerRept	ForecastBeforeStart	Duration	CloseAfterEnd	SpecialType	SpecialVal	LevelCondition	LevelVal
-id	content_id	available			type		server_groups	trigger_type	trigger_val	reopen		trigger_rept	forecast_before_start	duration	close_after_end				
-																			
-编号	内容ID	开启状态	活动入口	新活动入口	类型	跨服组	服务器组	时间类型	时间数值	循环状态	开服时间限制	再次触发时间	预告时间	持续时间	关闭时间	特殊条件	特殊条件值	等级条件	等级条件值
-																			
-																			
-1000001	102	1	99	25	1	0	[]	2	7d	0	0h	0h	0h	7d	24h	0	0	0	0
-1000003	1000003	1	99	24	7002	0	[]	0		0	0h	0h	0h	7d	24h	0	0	0	0
-70000001	0	1	0	0	7001	0	[]	0		0						0		0	0
-1000004	1000004	1	99	0	7003	0	[]	5	1000003	0	0h	0h	0h		0h	0	0	0	0
+S_INT_id	A_INT_content_id	S_BOL_available	A_INT_tab	C_INT_new_tab	A_INT_type	A_INT_across_server_group	S_ARR_server_groups	S_INT_trigger_type	S_STR_trigger_val	S_BOL_reopen	S_STR_open_day_limit	S_STR_trigger_rept	S_STR_forecast_before_start	S_STR_duration	S_STR_close_after_end	S_INT_special_type	S_STR_special_val	S_INT_level_condition	S_INT_level_val	C_STR_card_resource
+s	cs	s	cs	c	cs	cs	s	s	s	s	s	s	s	s	s	s	s	s	s	c
+int	int	bool	int	int	int	int	int[]	int	string	bool	string	string	string	string	string	int	string	int	int	string
+ID	ContentID	Available	Tab	NewTab	Type	AcrossServerGroup	ServerGroups	TriggerType	TriggerVal	Reopen	OpenDayLimit	TriggerRept	ForecastBeforeStart	Duration	CloseAfterEnd	SpecialType	SpecialVal	LevelCondition	LevelVal	CardResource
+id	content_id	available			type		server_groups	trigger_type	trigger_val	reopen		trigger_rept	forecast_before_start	duration	close_after_end					
+																				
+编号	内容ID	开启状态	活动入口	新活动入口	类型	跨服组	服务器组	时间类型	时间数值	循环状态	开服时间限制	再次触发时间	预告时间	持续时间	关闭时间	特殊条件	特殊条件值	等级条件	等级条件值	活动卡片图片（Resources 相对路径，不含扩展名）
+																				
+																				
+1000001	102	1	99	25	1	0	[]	2	7d	0	0h	0h	0h	7d	24h	0	0	0	0	UI/CloudGateFeatures/scene-cultivation
+1000003	1000003	1	99	24	7002	0	[]	0		0	0h	0h	0h	7d	24h	0	0	0	0	UI/CloudGateFeatures/scene-chest
+70000001	0	1	0	0	7001	0	[]	0		0						0		0	0	UI/CloudGateFeatures/scene-gate
+1000004	1000004	1	99	0	7003	0	[]	5	1000003	0	0h	0h	0h		0h	0	0	0	0	UI/CloudGateFeatures/scene-market
