@@ -8,6 +8,6 @@ id	content_id	available			type		server_groups	trigger_type	trigger_val	reopen		t
 																				
 																				
 1000001	102	1	99	25	1	0	[]	2	7d	0	0h	0h	0h	7d	24h	0	0	0	0	UI/CloudGateFeatures/scene-cultivation
-1000003	1000003	1	99	24	7002	0	[]	0		0	0h	0h	0h	7d	24h	0	0	0	0	UI/CloudGateFeatures/scene-chest
-70000001	0	1	0	0	7001	0	[]	0		0						0		0	0	UI/CloudGateFeatures/scene-gate
-1000004	1000004	1	99	0	7003	0	[]	5	1000003	0	0h	0h	0h		0h	0	0	0	0	UI/CloudGateFeatures/scene-market
+1000003	1000003	1	99	24	7002	0	[]	0		0	0h	0h	0h	7d	24h	0	0	0	0	UI/CloudGateFeatures/card-sealed-scroll
+70000001	0	1	0	0	7001	0	[]	0		0						0		0	0	UI/CloudGateFeatures/card-cinnabar-gate
+1000004	1000004	1	99	0	7003	0	[]	5	1000003	0	0h	0h	0h		0h	0	0	0	0	UI/CloudGateFeatures/card-lantern-market
