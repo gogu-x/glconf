@@ -1,0 +1,11 @@
+A_INT_id	A_STR_basic	A_STR_skill	A_STR_bless	A_STR_followup	A_STR_sweep	A_STR_idle	A_STR_guard	A_STR_death	A_STR_walk	A_STR_run	A_FLT_basic_release	A_FLT_skill_release	A_FLT_sweep_release	A_FLT_follow_release	A_FLT_bless_seconds	A_FLT_support_release	A_FLT_hammer_strike	A_FLT_hammer_heavy
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	string	string	string	string	string	string	float	float	float	float	float	float	float	float
+CfgID	Basic	Skill	Bless	Followup	Sweep	Idle	Guard	Death	Walk	Run	BasicRelease	SkillRelease	SweepRelease	FollowRelease	BlessSeconds	SupportRelease	HammerStrike	HammerHeavy
+id	basic	skill	bless	followup	sweep	idle	guard	death	walk	run	basic_release	skill_release	sweep_release	follow_release	bless_seconds	support_release	hammer_strike	hammer_heavy
+																		
+编号	普攻	技能	辅助	追击资源	横扫	待机	防守	倒地	行走	奔跑	普攻时机	技能时机	横扫时机	追击时机	施法秒数	辅助时机	锤击时机	重锤时机
+																		
+																		
+1	BasicAttack	OffensiveSkill	CastBless	BattleAnimations/RightHandAxeDrive	SpinSweep	CastIdle	AxeGuard	DeathForward	HeroWalk	HeroRun	0.4642857142857143	0.4609375	0.4883720930232558	0.3	0.78	0.4	0	0
+2	Strike	Heavy				Idle	Idle	Death	Move	Move	0.42	0.42	0	0	0	0.4	0.3870967741935484	0.46875

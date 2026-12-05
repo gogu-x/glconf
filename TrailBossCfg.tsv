@@ -1,0 +1,12 @@
+A_INT_id	A_STR_name	A_INT_node	A_FLT_height	A_STR_tint	A_STR_wx_tint	A_STR_main_model	A_STR_wx_model	A_INT_stage_id
+cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	int	float	string	string	string	string	int
+CfgID	Name	Node	Height	Tint	WxTint	MainModel	WxModel	StageID
+id	name	node	height	tint	wx_tint	main_model	wx_model	stage_id
+								
+编号	首领名称	地图节点	高度	主工程颜色	微信颜色	主工程模型	微信模型	场景编号
+								
+								
+0	竹林地精	6	0.75	#FFFFFF	#A3F2BD	StoneKing	Goblin	0
+1	寄生魔	10	0.85	#FFC086	#FFC086	Parasite	Parasite	1
+2	石阵蛮王	14	0.96	#ADD4FF	#ADD4FF	Brute	Brute	2

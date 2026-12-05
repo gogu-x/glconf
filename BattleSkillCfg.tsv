@@ -1,110 +1,110 @@
-C_INT_id	C_INT_cooldown	C_INT_target_rule	C_ARR_effects
-s	s	s	s
-int	int	int	TypIDVal[]
-CfgID	Cooldown	TargetRule	Effects
-id	cooldown	target_rule	effects
-			TypIDVal_P_cspb
-技能配置 ID	冷却行动次数	目标规则	effects (Typ=battle_damage/battle_heal/battle_status; ID=status ID; Val=flat; Pro=coefficient permille)
-
-
-1	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1000}]"
-2	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":750}]"
-3	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":8,""pro"":1450}]"
-4	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":900}]"
-5	6	4	"[{""typ"":""battle_status"",""id"":5,""val"":0,""pro"":0}]"
-6	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":6,""val"":0,""pro"":0}]"
-7	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":7,""val"":0,""pro"":0}]"
-8	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":850},{""typ"":""battle_status"",""id"":8,""val"":0,""pro"":0}]"
-9	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":6,""pro"":350},{""typ"":""battle_status"",""id"":9,""val"":0,""pro"":0}]"
-10	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":10,""val"":0,""pro"":0}]"
-11	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"
-12	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":900}]"
-13	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":13,""val"":0,""pro"":0}]"
-14	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":700},{""typ"":""battle_status"",""id"":14,""val"":0,""pro"":0}]"
-15	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1100},{""typ"":""battle_status"",""id"":15,""val"":0,""pro"":0}]"
-16	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"
-17	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1250}]"
-18	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":650},{""typ"":""battle_status"",""id"":18,""val"":0,""pro"":0}]"
-19	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":8,""pro"":550},{""typ"":""battle_status"",""id"":19,""val"":0,""pro"":0}]"
-20	6	4	"[{""typ"":""battle_status"",""id"":20,""val"":0,""pro"":0}]"
-21	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1000}]"
-22	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":750}]"
-23	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":11,""pro"":1450}]"
-24	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":900}]"
-25	6	4	"[{""typ"":""battle_status"",""id"":25,""val"":0,""pro"":0}]"
-26	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":26,""val"":0,""pro"":0}]"
-27	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":27,""val"":0,""pro"":0}]"
-28	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":850},{""typ"":""battle_status"",""id"":28,""val"":0,""pro"":0}]"
-29	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":8,""pro"":350},{""typ"":""battle_status"",""id"":29,""val"":0,""pro"":0}]"
-30	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":30,""val"":0,""pro"":0}]"
-31	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"
-32	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":900}]"
-33	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":33,""val"":0,""pro"":0}]"
-34	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":700},{""typ"":""battle_status"",""id"":34,""val"":0,""pro"":0}]"
-35	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1100},{""typ"":""battle_status"",""id"":35,""val"":0,""pro"":0}]"
-36	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"
-37	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1250}]"
-38	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":650},{""typ"":""battle_status"",""id"":38,""val"":0,""pro"":0}]"
-39	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":11,""pro"":550},{""typ"":""battle_status"",""id"":39,""val"":0,""pro"":0}]"
-40	6	4	"[{""typ"":""battle_status"",""id"":40,""val"":0,""pro"":0}]"
-41	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1000}]"
-42	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":750}]"
-43	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":14,""pro"":1450}]"
-44	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":18,""pro"":900}]"
-45	6	4	"[{""typ"":""battle_status"",""id"":45,""val"":0,""pro"":0}]"
-46	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":46,""val"":0,""pro"":0}]"
-47	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":47,""val"":0,""pro"":0}]"
-48	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":850},{""typ"":""battle_status"",""id"":48,""val"":0,""pro"":0}]"
-49	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":350},{""typ"":""battle_status"",""id"":49,""val"":0,""pro"":0}]"
-50	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":50,""val"":0,""pro"":0}]"
-51	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"
-52	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":900}]"
-53	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":53,""val"":0,""pro"":0}]"
-54	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":18,""pro"":700},{""typ"":""battle_status"",""id"":54,""val"":0,""pro"":0}]"
-55	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1100},{""typ"":""battle_status"",""id"":55,""val"":0,""pro"":0}]"
-56	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"
-57	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1250}]"
-58	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":650},{""typ"":""battle_status"",""id"":58,""val"":0,""pro"":0}]"
-59	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":550},{""typ"":""battle_status"",""id"":59,""val"":0,""pro"":0}]"
-60	6	4	"[{""typ"":""battle_status"",""id"":60,""val"":0,""pro"":0}]"
-61	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1000}]"
-62	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":750}]"
-63	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":17,""pro"":1450}]"
-64	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":22,""pro"":900}]"
-65	6	4	"[{""typ"":""battle_status"",""id"":65,""val"":0,""pro"":0}]"
-66	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":66,""val"":0,""pro"":0}]"
-67	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":67,""val"":0,""pro"":0}]"
-68	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":850},{""typ"":""battle_status"",""id"":68,""val"":0,""pro"":0}]"
-69	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":12,""pro"":350},{""typ"":""battle_status"",""id"":69,""val"":0,""pro"":0}]"
-70	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":70,""val"":0,""pro"":0}]"
-71	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"
-72	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":900}]"
-73	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":73,""val"":0,""pro"":0}]"
-74	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":22,""pro"":700},{""typ"":""battle_status"",""id"":74,""val"":0,""pro"":0}]"
-75	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1100},{""typ"":""battle_status"",""id"":75,""val"":0,""pro"":0}]"
-76	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"
-77	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1250}]"
-78	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":650},{""typ"":""battle_status"",""id"":78,""val"":0,""pro"":0}]"
-79	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":17,""pro"":550},{""typ"":""battle_status"",""id"":79,""val"":0,""pro"":0}]"
-80	6	4	"[{""typ"":""battle_status"",""id"":80,""val"":0,""pro"":0}]"
-81	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1000}]"
-82	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":750}]"
-83	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":20,""pro"":1450}]"
-84	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":26,""pro"":900}]"
-85	6	4	"[{""typ"":""battle_status"",""id"":85,""val"":0,""pro"":0}]"
-86	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":86,""val"":0,""pro"":0}]"
-87	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":87,""val"":0,""pro"":0}]"
-88	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":850},{""typ"":""battle_status"",""id"":88,""val"":0,""pro"":0}]"
-89	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":350},{""typ"":""battle_status"",""id"":89,""val"":0,""pro"":0}]"
-90	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":90,""val"":0,""pro"":0}]"
-91	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"
-92	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":900}]"
-93	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":93,""val"":0,""pro"":0}]"
-94	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":26,""pro"":700},{""typ"":""battle_status"",""id"":94,""val"":0,""pro"":0}]"
-95	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1100},{""typ"":""battle_status"",""id"":95,""val"":0,""pro"":0}]"
-96	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"
-97	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1250}]"
-98	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":650},{""typ"":""battle_status"",""id"":98,""val"":0,""pro"":0}]"
-99	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":20,""pro"":550},{""typ"":""battle_status"",""id"":99,""val"":0,""pro"":0}]"
-100	6	4	"[{""typ"":""battle_status"",""id"":100,""val"":0,""pro"":0}]"
-101	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750}]"
+C_INT_id	C_INT_cooldown	C_INT_target_rule	C_ARR_effects	A_INT_auto_priority
+cs	cs	cs	cs	cs
+int	int	int	TypIDVal[]	int
+CfgID	Cooldown	TargetRule	Effects	AutoPriority
+id	cooldown	target_rule	effects	auto_priority
+			TypIDVal_P_cspb	
+技能配置 ID	冷却行动次数	目标规则	effects (Typ=battle_damage/battle_heal/battle_status; ID=status ID; Val=flat; Pro=coefficient permille)	自动战斗优先级，数值大者优先，同值轮换
+""
+""
+1	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1000}]"	0
+2	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":750}]"	0
+3	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":8,""pro"":1450}]"	0
+4	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":900}]"	0
+5	6	4	"[{""typ"":""battle_status"",""id"":5,""val"":0,""pro"":0}]"	0
+6	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":6,""val"":0,""pro"":0}]"	0
+7	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":7,""val"":0,""pro"":0}]"	0
+8	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":850},{""typ"":""battle_status"",""id"":8,""val"":0,""pro"":0}]"	0
+9	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":6,""pro"":350},{""typ"":""battle_status"",""id"":9,""val"":0,""pro"":0}]"	0
+10	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":10,""val"":0,""pro"":0}]"	0
+11	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"	0
+12	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":900}]"	0
+13	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":13,""val"":0,""pro"":0}]"	0
+14	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":700},{""typ"":""battle_status"",""id"":14,""val"":0,""pro"":0}]"	0
+15	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1100},{""typ"":""battle_status"",""id"":15,""val"":0,""pro"":0}]"	0
+16	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"	0
+17	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":1250}]"	0
+18	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":4,""pro"":650},{""typ"":""battle_status"",""id"":18,""val"":0,""pro"":0}]"	0
+19	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":8,""pro"":550},{""typ"":""battle_status"",""id"":19,""val"":0,""pro"":0}]"	0
+20	6	4	"[{""typ"":""battle_status"",""id"":20,""val"":0,""pro"":0}]"	0
+21	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1000}]"	0
+22	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":750}]"	0
+23	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":11,""pro"":1450}]"	0
+24	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":900}]"	0
+25	6	4	"[{""typ"":""battle_status"",""id"":25,""val"":0,""pro"":0}]"	0
+26	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":26,""val"":0,""pro"":0}]"	0
+27	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":27,""val"":0,""pro"":0}]"	0
+28	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":850},{""typ"":""battle_status"",""id"":28,""val"":0,""pro"":0}]"	0
+29	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":8,""pro"":350},{""typ"":""battle_status"",""id"":29,""val"":0,""pro"":0}]"	0
+30	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":30,""val"":0,""pro"":0}]"	0
+31	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"	0
+32	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":900}]"	0
+33	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":33,""val"":0,""pro"":0}]"	0
+34	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":700},{""typ"":""battle_status"",""id"":34,""val"":0,""pro"":0}]"	0
+35	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1100},{""typ"":""battle_status"",""id"":35,""val"":0,""pro"":0}]"	0
+36	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"	0
+37	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":1250}]"	0
+38	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":7,""pro"":650},{""typ"":""battle_status"",""id"":38,""val"":0,""pro"":0}]"	0
+39	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":11,""pro"":550},{""typ"":""battle_status"",""id"":39,""val"":0,""pro"":0}]"	0
+40	6	4	"[{""typ"":""battle_status"",""id"":40,""val"":0,""pro"":0}]"	0
+41	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1000}]"	0
+42	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":750}]"	0
+43	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":14,""pro"":1450}]"	0
+44	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":18,""pro"":900}]"	0
+45	6	4	"[{""typ"":""battle_status"",""id"":45,""val"":0,""pro"":0}]"	0
+46	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":46,""val"":0,""pro"":0}]"	0
+47	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":47,""val"":0,""pro"":0}]"	0
+48	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":850},{""typ"":""battle_status"",""id"":48,""val"":0,""pro"":0}]"	0
+49	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":10,""pro"":350},{""typ"":""battle_status"",""id"":49,""val"":0,""pro"":0}]"	0
+50	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":50,""val"":0,""pro"":0}]"	0
+51	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"	0
+52	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":900}]"	0
+53	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":53,""val"":0,""pro"":0}]"	0
+54	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":18,""pro"":700},{""typ"":""battle_status"",""id"":54,""val"":0,""pro"":0}]"	0
+55	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1100},{""typ"":""battle_status"",""id"":55,""val"":0,""pro"":0}]"	0
+56	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"	0
+57	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":1250}]"	0
+58	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":10,""pro"":650},{""typ"":""battle_status"",""id"":58,""val"":0,""pro"":0}]"	0
+59	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":550},{""typ"":""battle_status"",""id"":59,""val"":0,""pro"":0}]"	0
+60	6	4	"[{""typ"":""battle_status"",""id"":60,""val"":0,""pro"":0}]"	0
+61	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1000}]"	0
+62	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":750}]"	0
+63	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":17,""pro"":1450}]"	0
+64	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":22,""pro"":900}]"	0
+65	6	4	"[{""typ"":""battle_status"",""id"":65,""val"":0,""pro"":0}]"	0
+66	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":66,""val"":0,""pro"":0}]"	0
+67	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":67,""val"":0,""pro"":0}]"	0
+68	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":850},{""typ"":""battle_status"",""id"":68,""val"":0,""pro"":0}]"	0
+69	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":12,""pro"":350},{""typ"":""battle_status"",""id"":69,""val"":0,""pro"":0}]"	0
+70	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":70,""val"":0,""pro"":0}]"	0
+71	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"	0
+72	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":900}]"	0
+73	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":73,""val"":0,""pro"":0}]"	0
+74	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":22,""pro"":700},{""typ"":""battle_status"",""id"":74,""val"":0,""pro"":0}]"	0
+75	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1100},{""typ"":""battle_status"",""id"":75,""val"":0,""pro"":0}]"	0
+76	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"	0
+77	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":1250}]"	0
+78	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":13,""pro"":650},{""typ"":""battle_status"",""id"":78,""val"":0,""pro"":0}]"	0
+79	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":17,""pro"":550},{""typ"":""battle_status"",""id"":79,""val"":0,""pro"":0}]"	0
+80	6	4	"[{""typ"":""battle_status"",""id"":80,""val"":0,""pro"":0}]"	0
+81	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1000}]"	0
+82	3	2	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":750}]"	0
+83	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":20,""pro"":1450}]"	0
+84	5	3	"[{""typ"":""battle_heal"",""id"":0,""val"":26,""pro"":900}]"	0
+85	6	4	"[{""typ"":""battle_status"",""id"":85,""val"":0,""pro"":0}]"	0
+86	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750},{""typ"":""battle_status"",""id"":86,""val"":0,""pro"":0}]"	0
+87	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850},{""typ"":""battle_status"",""id"":87,""val"":0,""pro"":0}]"	0
+88	4	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":850},{""typ"":""battle_status"",""id"":88,""val"":0,""pro"":0}]"	0
+89	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":14,""pro"":350},{""typ"":""battle_status"",""id"":89,""val"":0,""pro"":0}]"	0
+90	6	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":500},{""typ"":""battle_status"",""id"":90,""val"":0,""pro"":0}]"	0
+91	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":650}]"	0
+92	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":900}]"	0
+93	5	2	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":450},{""typ"":""battle_status"",""id"":93,""val"":0,""pro"":0}]"	0
+94	6	4	"[{""typ"":""battle_heal"",""id"":0,""val"":26,""pro"":700},{""typ"":""battle_status"",""id"":94,""val"":0,""pro"":0}]"	0
+95	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1100},{""typ"":""battle_status"",""id"":95,""val"":0,""pro"":0}]"	0
+96	0	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":850}]"	0
+97	3	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":1250}]"	0
+98	5	1	"[{""typ"":""battle_damage"",""id"":0,""val"":16,""pro"":650},{""typ"":""battle_status"",""id"":98,""val"":0,""pro"":0}]"	0
+99	6	3	"[{""typ"":""battle_heal"",""id"":0,""val"":20,""pro"":550},{""typ"":""battle_status"",""id"":99,""val"":0,""pro"":0}]"	0
+100	6	4	"[{""typ"":""battle_status"",""id"":100,""val"":0,""pro"":0}]"	0
+101	8	1	"[{""typ"":""battle_damage"",""id"":0,""val"":0,""pro"":750}]"	0

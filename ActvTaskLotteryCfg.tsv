@@ -1,5 +1,5 @@
-S_INT_id	S_INT_task_group_id	S_INT_lottery_pool_id	S_INT_shop_actv_cfg_id	S_INT_item_group_id	S_INT_unclaimed_daily_policy
-s	s	s	s	s	s
+A_INT_id	S_INT_task_group_id	A_INT_lottery_pool_id	S_INT_shop_actv_cfg_id	S_INT_item_group_id	S_INT_unclaimed_daily_policy
+cs	s	cs	s	s	s
 int	int	int	int	int	int
 CfgID	TaskGroupID	LotteryPoolID	ShopActvCfgID	ItemGroupID	UnclaimedDailyPolicy
 id	task_group_id	lottery_pool_id	shop_actv_cfg_id	item_group_id	unclaimed_daily_policy

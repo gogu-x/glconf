@@ -1,0 +1,26 @@
+A_INT_id	A_STR_name	A_STR_source	A_FLT_release
+cs	cs	cs	cs
+int	string	string	float
+CfgID	Name	Source	Release
+id	name	source	release
+			
+编号	动画名	资源	出手秒数
+			
+			
+0	CastIdle	standing idle	0.0
+1	CastForward	Standing 1H Magic Attack 01	0.95
+2	CastSweep	Standing 1H Magic Attack 02	0.65
+3	CastUpward	Standing 1H Magic Attack 03	0.9
+4	CastPush	Standing 2H Magic Attack 01	1.35
+5	CastPushTwist	Standing 2H Magic Attack 02	1.45
+6	CastDrive	Standing 2H Magic Attack 03	1.13
+7	CastLunge	Standing 2H Magic Attack 04	1.0
+8	CastWeave	Vampire A Lusth@Spell Casting	1.4
+9	CastSeal	Standing 2H Magic Attack 05	2.25
+10	CastGround	Standing 2H Magic Area Attack 01	1.43
+11	CastBurst	Standing 2H Magic Area Attack 02	1.88
+12	CastBless	standing 1H cast spell 01	0.78
+13	CastRestore	Standing 2H Cast Spell 01	1.43
+14	CastHeal	Vampire A Lusth@Magic Heal	1.0
+15	CastWard	Vampire A Lusth@Wide Arm Spell Casting	1.72
+16	CastPower	Vampire A Lusth@Sword And Shield Power Up	0.72

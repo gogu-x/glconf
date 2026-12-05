@@ -1,0 +1,13 @@
+A_INT_id	A_STR_name
+cs	cs
+int	string
+CfgID	Name
+id	name
+	
+分类编号	分类名
+	
+	
+0	珍稀装备
+1	养成材料
+2	道具礼包
+3	其他兑换

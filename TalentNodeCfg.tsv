@@ -1,5 +1,5 @@
-S_INT_id	S_INT_branch_id	S_INT_ui_index	S_INT_parent_id	S_INT_point_cost	S_BOL_is_root	S_STR_name	S_STR_effect	S_STR_icon_key	S_INT_max_hp_permille	S_INT_attack_permille	S_INT_defense_permille	S_INT_speed_permille
-s	s	s	s	s	s	s	s	s	s	s	s	s
+A_INT_id	A_INT_branch_id	A_INT_ui_index	A_INT_parent_id	A_INT_point_cost	A_BOL_is_root	A_STR_name	A_STR_effect	A_STR_icon_key	S_INT_max_hp_permille	S_INT_attack_permille	S_INT_defense_permille	S_INT_speed_permille
+cs	cs	cs	cs	cs	cs	cs	cs	cs	s	s	s	s
 int	int	int	int	int	bool	string	string	string	int	int	int	int
 CfgID	BranchID	UIIndex	ParentID	PointCost	IsRoot	Name	Effect	IconKey	MaxHpPermille	AttackPermille	DefensePermille	SpeedPermille
 id	branch_id	ui_index	parent_id	point_cost	is_root	name	effect	icon_key	max_hp_permille	attack_permille	defense_permille	speed_permille

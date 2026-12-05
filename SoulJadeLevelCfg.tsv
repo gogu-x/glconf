@@ -1,5 +1,5 @@
-S_INT_id	S_LONG_upgrade_cost	S_LONG_refine_cost	S_INT_affix_count	S_INT_upgrade_permille	S_INT_new_affix_permille	S_INT_refine_min_permille	S_INT_refine_max_permille	S_ARR_allowed_attributes
-s	s	s	s	s	s	s	s	s
+A_INT_id	A_LONG_upgrade_cost	A_LONG_refine_cost	S_INT_affix_count	S_INT_upgrade_permille	S_INT_new_affix_permille	S_INT_refine_min_permille	S_INT_refine_max_permille	S_ARR_allowed_attributes
+cs	cs	cs	s	s	s	s	s	s
 int	long	long	int	int	int	int	int	int[]
 CfgID	UpgradeCost	RefineCost	AffixCount	UpgradePermille	NewAffixPermille	RefineMinPermille	RefineMaxPermille	AllowedAttributes
 id	upgrade_cost	refine_cost	affix_count	upgrade_permille	new_affix_permille	refine_min_permille	refine_max_permille	allowed_attributes

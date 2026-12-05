@@ -1,0 +1,11 @@
+A_INT_id	A_STR_paper	A_STR_ink	A_STR_muted	A_STR_jade	A_STR_blue	A_STR_gold	A_STR_cinnabar	A_STR_line_color
+cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	string	string	string	string
+CfgID	Paper	Ink	Muted	Jade	Blue	Gold	Cinnabar	LineColor
+id	paper	ink	muted	jade	blue	gold	cinnabar	line_color
+								
+编号	纸色	墨色	次要文字	翡翠	蓝色	金色	朱砂	分割线
+								
+								
+0	#F8F4E8FF	#102F3DFF	#556867FF	#266960FF	#407EA4FF	#BD9451FF	#BA634DFF	#CFC7B4FF
+1	#F3F0E8FF	#273330FF	#707B75FF	#347F78FF	#407EA4FF	#BD9451FF	#BA634DFF	#CFC7B4FF

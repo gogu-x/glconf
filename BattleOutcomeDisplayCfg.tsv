@@ -1,0 +1,13 @@
+A_INT_id	A_STR_title	A_STR_scene	A_STR_tint
+cs	cs	cs	cs
+int	string	string	string
+CfgID	Title	Scene	Tint
+id	title	scene	tint
+			
+编号	结算标题	背景	强调色
+			
+			
+0	战斗结束	Draw	#DAB773
+1	试炼胜利	Victory	#DAB773
+2	试炼未成	Defeat	#DE9B80
+3	势均力敌	Draw	#94CAB7

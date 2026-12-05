@@ -1,0 +1,20 @@
+A_INT_id	A_STR_name	A_STR_art	A_STR_description	A_INT_menu_order	A_STR_empty_text	A_STR_background	A_STR_scene
+cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	int	string	string	string
+CfgID	Name	Art	Description	MenuOrder	EmptyText	Background	Scene
+id	name	art	description	menu_order	empty_text	background	scene
+							
+编号	名称	图标	说明	更多菜单顺序	未取得玩法数据时的说明	主工程页面背景	主工程页头场景
+							
+							
+0	修炼	cultivation	灵根与天赋	0		page-mist	scene-cultivation
+1	背包	inventory	查看背包	1	当前背包服务尚未接入，已同步的装备可在灵器仓库查看	page-jade-coffer	scene-study
+2	仙途指引	quest	玩法指引	2		page-route-scroll	scene-study
+3	宗门	sect		3	宗门列表、成员与公告尚未接入	page-sect-gate	scene-study
+4	活动	activity		4	暂无开放活动	page-lanterns	scene-chest
+5	福利	welfare		5	暂无开放福利	page-lanterns	scene-chest
+6	更多	more		-1		page-mist	scene-study
+7	道侣	character		6	羁绊与道侣数据尚未接入，暂不可查看羁绊或安排上阵	page-valley	scene-study
+8	排行	rank		7	暂无排名数据	page-mist	scene-study
+9	洞府	sect		8	洞府等级、建筑与产出尚未接入	page-valley	scene-study
+10	设置	settings	声音与画面	9		page-mist	scene-study

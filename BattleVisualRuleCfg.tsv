@@ -1,0 +1,10 @@
+A_INT_id	A_STR_hero_model	A_STR_stone_model	A_ARR_monster_models	A_FLT_trail_hero_height	A_FLT_engage_distance	A_STR_sanctum	A_STR_alternate	A_STR_trail	A_STR_wide_trail
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string[]	float	float	string	string	string	string
+CfgID	HeroModel	StoneModel	MonsterModels	TrailHeroHeight	EngageDistance	Sanctum	Alternate	Trail	WideTrail
+id	hero_model	stone_model	monster_models	trail_hero_height	engage_distance	sanctum	alternate	trail	wide_trail
+									
+编号	主角模型	锤击模型	怪物模型名	探索角色高度	接战距离	擂台资源	备用擂台	竖屏路线资源	横屏路线资源
+									
+									
+1	Characters/DreyarHero/Dreyar	Characters/MixamoMonsters/StoneKing/StoneKing	"[""Goblin"", ""Parasite"", ""Brute"", ""Nightshade"", ""Zombiegirl"", ""Copzombie"", ""Maw"", ""Vampire""]"	0.68	0.39	SunkenSanctum	MoonArena	ValleyTrail	ValleyTrailWide

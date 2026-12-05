@@ -1,0 +1,13 @@
+A_INT_id	A_STR_name	A_STR_icon
+cs	cs	cs
+int	string	string
+CfgID	Name	Icon
+id	name	icon
+		
+编号	名称	图标
+		
+		
+0	宗门试炼	sect
+1	藏经阁	talent
+2	贡献商店	welfare
+3	成员名册	character

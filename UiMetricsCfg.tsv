@@ -1,0 +1,11 @@
+A_INT_id	A_FLT_text_scale	A_FLT_top_padding	A_FLT_footer_height	A_INT_min_button_size
+cs	cs	cs	cs	cs
+int	float	float	float	int
+CfgID	TextScale	TopPadding	FooterHeight	MinButtonSize
+id	text_scale	top_padding	footer_height	min_button_size
+				
+编号	字号倍率	留顶	底栏高度	按钮最小字号
+				
+				
+1	1	48	136	22
+2	1	0	136	22

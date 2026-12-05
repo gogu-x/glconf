@@ -1,9 +1,9 @@
 C_INT_id	C_INT_kind	C_INT_duration_turns	C_LONG_potency	C_ARR_modifier	C_LONG_duration_ms	C_LONG_interval_ms
-s	s	s	s	s	s	s
+cs	cs	s	s	s	s	s
 int	int	int	long	TypIDVal[]	long	long
 CfgID	Kind	DurationTurns	Potency	Modifier	DurationMS	IntervalMS
 id	kind	duration_turns	potency	modifier	duration_ms	interval_ms
-				TypIDVal_P_cspb	""	""
+				TypIDVal_P_cspb		
 状态配置 ID	状态类型	持续行动次数	DOT 或 HOT 数值	attribute modifiers (Typ=battle_attribute; IDs 1..4=max_hp/attack/defense/speed)	持续毫秒数，零表示按回合	周期毫秒数，非周期效果填零
 
 

@@ -1,0 +1,11 @@
+A_INT_id	A_STR_name	A_STR_title	A_STR_figure	A_STR_scene	A_STR_portrait	A_STR_avatar	A_STR_lobby_figure	A_STR_lobby_avatar
+cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	string	string	string	string
+CfgID	Name	Title	Figure	Scene	Portrait	Avatar	LobbyFigure	LobbyAvatar
+id	name	title	figure	scene	portrait	avatar	lobby_figure	lobby_avatar
+								
+编号	名称	称号	立绘	背景	小像	头像	微信大厅角色	微信大厅头像
+								
+								
+0	清风道人	剑修 · 御剑乘风	hero-character	scene-sage	portrait-sage	avatar	lobby-hero-seated	lobby-avatar-male
+1	云梦仙子	灵修 · 月华灵韵	hero-character-female	scene-fairy	portrait-fairy	avatar-female	lobby-hero-female	lobby-avatar-female

@@ -1,5 +1,5 @@
-S_INT_id	S_INT_goods_group_id	S_LNG_close_delay
-s	s	s
+A_INT_id	A_INT_goods_group_id	S_LNG_close_delay
+cs	cs	s
 int	int	long
 CfgID	GoodsGroupID	CloseDelay
 id	goods_group_id	close_delay

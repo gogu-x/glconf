@@ -1,0 +1,10 @@
+A_INT_id	A_INT_gate_port	A_STR_gate_path	A_STR_local_gate	A_FLT_heartbeat	A_FLT_request_timeout	A_FLT_volume	A_FLT_journey_refresh	A_ARR_pool_limits
+cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	int	string	string	float	float	float	float	int[]
+CfgID	GatePort	GatePath	LocalGate	Heartbeat	RequestTimeout	Volume	JourneyRefresh	PoolLimits
+id	gate_port	gate_path	local_gate	heartbeat	request_timeout	volume	journey_refresh	pool_limits
+								
+编号	缺省端口	网关路径	本机网关	心跳秒数	请求超时	初始音量	修炼同步秒数	特效池容量
+								
+								
+1	8001	/ws	ws://127.0.0.1:8001/ws	20	12	1	15	[32,16,16,12,12,16,12]

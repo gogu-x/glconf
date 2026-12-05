@@ -1,0 +1,18 @@
+A_INT_id	A_STR_name	A_STR_art	A_STR_caption	A_STR_tint	A_INT_effect_mask	A_INT_min_targets	A_INT_priority
+cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	int	int	int
+CfgID	Name	Art	Caption	Tint	EffectMask	MinTargets	Priority
+id	name	art	caption	tint	effect_mask	min_targets	priority
+							
+编号	类型名	指令图标	指令简称	颜色	表现位	最少目标	判定顺序
+							
+							
+0	技能	Seal	技能	#26B8F0	0	0	99
+1	单体伤害	Slash	单攻	#BD47FF	1	0	8
+2	群体伤害	Gale	群攻	#BD47FF	1	2	7
+3	治疗	Lotus	治疗	#2EB878	2	0	4
+4	眩晕	Thunder	眩晕	#FFB229	4	0	0
+5	沉默	Seal	沉默	#BA6EFF	8	0	1
+6	持续伤害	Flame	持续伤害	#EB5C38	16	0	2
+7	持续治疗	Regrowth	回春	#2EB878	32	0	3
+8	属性变化	Ward	增益	#599CFF	64	0	5

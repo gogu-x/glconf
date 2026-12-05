@@ -1,5 +1,5 @@
-S_INT_id	S_STR_name	S_STR_rarity	S_STR_icon_key	S_INT_initial_attribute	S_INT_initial_permille
-s	s	s	s	s	s
+A_INT_id	A_STR_name	A_STR_rarity	A_STR_icon_key	S_INT_initial_attribute	S_INT_initial_permille
+cs	cs	cs	cs	s	s
 int	string	string	string	int	int
 CfgID	Name	Rarity	IconKey	InitialAttribute	InitialPermille
 id	name	rarity	icon_key	initial_attribute	initial_permille

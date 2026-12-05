@@ -1,0 +1,23 @@
+A_INT_id	A_STR_page	A_INT_tab_id	A_STR_name	A_STR_icon
+cs	cs	cs	cs	cs
+int	string	int	string	string
+CfgID	Page	TabID	Name	Icon
+id	page	tab_id	name	icon
+				
+编号	页面	页内编号	名称	图标
+				
+				
+0	Inventory	0	全部	
+1	Inventory	1	装备	
+2	Inventory	2	材料	
+3	Inventory	3	消耗品	
+4	Task	0	主线	
+5	Task	1	每日	
+6	Task	2	成就	
+7	Rank	0	战力榜	
+8	Rank	1	秘境榜	
+9	Rank	2	宗门榜	
+10	Estate	0	灵田	jade_leaf
+11	Estate	1	藏经阁	talent
+12	Estate	2	炼丹房	flame
+13	Estate	3	静修室	cultivation

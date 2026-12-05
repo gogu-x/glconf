@@ -1,0 +1,13 @@
+A_INT_id	A_STR_name	A_STR_character_label	A_STR_icon_key	A_INT_sort
+cs	cs	cs	cs	cs
+int	string	string	string	int
+CfgID	Name	CharacterLabel	IconKey	Sort
+id	name	character_label	icon_key	sort
+				
+属性编号	属性名称	角色面板名称	属性图标	显示顺序
+				
+				
+1	生命	气血	health	1
+2	攻击	攻击	attack	2
+3	防御	防御	defense	3
+4	速度	速度	speed	4

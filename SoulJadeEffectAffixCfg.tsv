@@ -1,5 +1,5 @@
 C_INT_id	C_STR_name	C_INT_effect_type	C_INT_roll_weight	C_INT_trigger_threshold	C_INT_gain_per_hit	C_INT_damage_coefficient_permille	C_INT_target_rule
-s	s	s	s	s	s	s	s
+cs	cs	s	s	s	s	s	s
 int	string	int	int	int	int	int	int
 CfgID	Name	EffectType	RollWeight	TriggerThreshold	GainPerHit	DamageCoefficientPermille	TargetRule
 id	name	effect_type	roll_weight	trigger_threshold	gain_per_hit	damage_coefficient_permille	target_rule

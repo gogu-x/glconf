@@ -1,0 +1,15 @@
+A_INT_id	A_INT_x	A_INT_y	A_INT_wx_x	A_INT_wx_y
+cs	cs	cs	cs	cs
+int	int	int	int	int
+CfgID	X	Y	WxX	WxY
+id	x	y	wx_x	wx_y
+				
+编号	环内横坐标	环内纵坐标	微信横坐标	微信纵坐标
+				
+				
+1	374	270	470	343
+2	877	270	245	410
+3	187	625	695	410
+4	1065	625	245	610
+5	374	969	695	610
+6	877	969	470	710

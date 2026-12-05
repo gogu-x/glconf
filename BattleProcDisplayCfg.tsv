@@ -1,0 +1,11 @@
+A_INT_id	A_STR_art	A_STR_name	A_FLT_duration	A_STR_tint
+cs	cs	cs	cs	cs
+int	string	string	float	string
+CfgID	Art	Name	Duration	Tint
+id	art	name	duration	tint
+				
+编号	触发资源	特效名	持续秒数	颜色
+				
+				
+4	IceBurst	IceBurstEffect	0.48	#5CDBFF
+5	ThunderProc	ThunderEffect	0.48	#FFD13D

@@ -1,5 +1,5 @@
-S_INT_id	S_INT_group_id	S_INT_weight	S_INT_reward_group_id
-s	s	s	s
+A_INT_id	A_INT_group_id	S_INT_weight	A_INT_reward_group_id
+cs	cs	s	cs
 int	int	int	int
 CfgID	GroupID	Weight	RewardGroupID
 id	group_id	weight	reward_group_id

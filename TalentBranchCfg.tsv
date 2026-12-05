@@ -1,5 +1,5 @@
-S_INT_id	S_STR_name	S_STR_icon_key
-s	s	s
+A_INT_id	A_STR_name	A_STR_icon_key
+cs	cs	cs
 int	string	string
 CfgID	Name	IconKey
 id	name	icon_key

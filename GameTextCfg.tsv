@@ -1,0 +1,10 @@
+A_INT_id	A_STR_go	A_STR_view	A_STR_claim	A_STR_claimed	A_STR_sync	A_STR_use	A_STR_consumed	A_STR_complete	A_STR_breakthrough	A_STR_training	A_STR_full_realm	A_STR_waiting	A_STR_max_realm	A_STR_ready	A_STR_accumulating	A_STR_continue_after	A_STR_realm_complete	A_STR_break_success	A_STR_pill_used	A_STR_reward_received	A_STR_refresh	A_STR_change_appearance	A_STR_equip_storage	A_STR_equip_hint	A_STR_donate	A_STR_shop_buy	A_STR_login_reached	A_STR_locked	A_STR_talent_reset	A_STR_settings	A_STR_hour	A_STR_minute
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string	string
+CfgID	Go	View	Claim	Claimed	Sync	Use	Consumed	Complete	Breakthrough	Training	FullRealm	Waiting	MaxRealm	Ready	Accumulating	ContinueAfter	RealmComplete	BreakSuccess	PillUsed	RewardReceived	Refresh	ChangeAppearance	EquipStorage	EquipHint	Donate	ShopBuy	LoginReached	Locked	TalentReset	Settings	Hour	Minute
+id	go	view	claim	claimed	sync	use	consumed	complete	breakthrough	training	full_realm	waiting	max_realm	ready	accumulating	continue_after	realm_complete	break_success	pill_used	reward_received	refresh	change_appearance	equip_storage	equip_hint	donate	shop_buy	login_reached	locked	talent_reset	settings	hour	minute
+																																
+编号	前往	查看	领取	已领取	待同步	服用	已用尽	已圆满	突破境界	修炼中	境界圆满	修炼中·待圆满	已达当前最高境界	灵气充盈·可突破	正在凝聚灵气	突破后继续积累修为	当前境界已圆满	突破成功	丹药已炼化	奖励已领取	刷新	切换形象	灵器仓库	查看已同步的装备	宗门捐献	兑换	已达成	待解锁	重置天赋	设置	小时	分钟
+																																
+																																
+1	前往	查看	领取	已领取	待同步	服用	已用尽	已圆满	突破境界	修炼中	境界圆满	修炼中 · 待圆满	已达当前最高境界	灵气充盈 · 可突破	正在凝聚灵气	突破后继续积累修为	当前境界已圆满	突破成功	丹药已炼化	奖励已领取	刷新	切换形象	灵器仓库	查看已同步的装备	宗门捐献	兑换	已达成	待解锁	重置天赋	设置	小时	分钟

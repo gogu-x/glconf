@@ -1,0 +1,10 @@
+A_INT_id	A_STR_node	A_INT_enabled	A_STR_hint
+cs	cs	cs	cs
+int	string	int	string
+CfgID	Node	Enabled	Hint
+id	node	enabled	hint
+			
+编号	地图入口	是否开放	开放说明
+			
+			
+1	qingyun	1	当前试炼已开放

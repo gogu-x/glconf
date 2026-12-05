@@ -1,5 +1,5 @@
-S_INT_id	S_INT_cost_item_id	S_LNG_cost_count	S_ARR_draw_counts	S_INT_reward_group_id	S_INT_draw_mode
-s	s	s	s	s	s
+A_INT_id	A_INT_cost_item_id	A_LNG_cost_count	A_ARR_draw_counts	A_INT_reward_group_id	S_INT_draw_mode
+cs	cs	cs	cs	cs	s
 int	int	long	int[]	int	int
 CfgID	CostItemID	CostCount	DrawCounts	RewardGroupID	DrawMode
 id	cost_item_id	cost_count	draw_counts	reward_group_id	draw_mode

@@ -1,0 +1,12 @@
+A_INT_id	A_STR_name	A_STR_icon	A_STR_alternate_icon
+cs	cs	cs	cs
+int	string	string	string
+CfgID	Name	Icon	AlternateIcon
+id	name	icon	alternate_icon
+			
+编号	控件名称	图标	备用图标
+			
+			
+1	主音量	audio_volume	settings
+2	静音	audio_mute	settings
+3	画面质量	quality_landscape	sect

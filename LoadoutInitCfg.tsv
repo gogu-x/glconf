@@ -1,5 +1,5 @@
-S_INT_id	S_ARR_soul_jade_config_ids	S_ARR_equipped_soul_jade_config_ids	S_INT_soul_jade_level	S_LONG_soul_jade_essence	S_INT_soul_jade_slot_count
-s	s	s	s	s	s
+A_INT_id	S_ARR_soul_jade_config_ids	S_ARR_equipped_soul_jade_config_ids	S_INT_soul_jade_level	S_LONG_soul_jade_essence	A_INT_soul_jade_slot_count
+cs	s	s	s	s	cs
 int	int[]	int[]	int	long	int
 CfgID	SoulJadeConfigIDs	EquippedSoulJadeConfigIDs	SoulJadeLevel	SoulJadeEssence	SoulJadeSlotCount
 id	soul_jade_config_ids	equipped_soul_jade_config_ids	soul_jade_level	soul_jade_essence	soul_jade_slot_count

@@ -1,0 +1,11 @@
+A_INT_id	A_STR_name	A_STR_tint
+cs	cs	cs
+int	string	string
+CfgID	Name	Tint
+id	name	tint
+		
+编号	品质	文字颜色
+		
+		
+1	神品	#744D1B
+2	极品	#2A5A76

@@ -1,0 +1,15 @@
+A_INT_id	A_STR_key	A_STR_name
+cs	cs	cs
+int	string	string
+CfgID	Key	Name
+id	key	name
+		
+编号	画质选项	显示名称
+		
+		
+0	Very Low	极低
+1	Low	低
+2	Medium	中
+3	High	高
+4	Very High	极高
+5	Ultra	超高
