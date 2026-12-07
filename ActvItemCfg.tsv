@@ -1,5 +1,5 @@
-C_INT_id	S_INT_group_id	C_STR_name	S_INT_scope	S_INT_expire_policy	C_STR_icon_key
-c	s	c	s	s	c
+A_INT_id	S_INT_group_id	C_STR_name	S_INT_scope	S_INT_expire_policy	C_STR_icon_key
+cs	s	c	s	s	c
 int	int	string	int	int	string
 CfgID	GroupID	Name	Scope	ExpirePolicy	IconKey
 id	group_id	name	scope	expire_policy	icon_key
