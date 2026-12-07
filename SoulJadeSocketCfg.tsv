@@ -1,5 +1,5 @@
-A_INT_id	A_INT_x	A_INT_y	A_INT_wx_x	A_INT_wx_y
-cs	cs	cs	cs	cs
+C_INT_id	C_INT_x	C_INT_y	C_INT_wx_x	C_INT_wx_y
+c	c	c	c	c
 int	int	int	int	int
 CfgID	X	Y	WxX	WxY
 id	x	y	wx_x	wx_y

@@ -4,7 +4,7 @@ int	int	int	int	long
 CfgID	GroupID	RewardType	RewardID	Count
 id	group_id	reward_type	reward_id	count
 				
-配置编号，表内唯一且大于零	奖励组编号，领取时发放组内全部条目	奖励类型：1=ActvItemCfg 活动道具；2=BattleEquipCfg 装备	奖励配置编号，由 RewardType 决定引用表	奖励数量，必须大于零
+配置编号，表内唯一且大于零	奖励组编号，领取时发放组内全部条目	奖励类型：1=普通资源；2=装备，与 ItemCfg.type 一致	奖励资源编号，对应 ItemCfg.id	奖励数量，必须大于零
 				
 				
 1	100031	1	1000301	2
@@ -14,7 +14,7 @@ id	group_id	reward_type	reward_id	count
 5	100034	1	1000302	10
 6	100041	1	1000302	3
 7	100042	1	1000302	8
-8	100043	2	1	1
-9	100051	2	1	1
-10	100052	2	2	1
+8	100043	2	4001	1
+9	100051	2	4001	1
+10	100052	2	4002	1
 11	100053	1	1000301	1

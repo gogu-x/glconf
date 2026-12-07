@@ -1,5 +1,5 @@
-A_INT_id	A_STR_node	A_INT_enabled	A_STR_hint
-cs	cs	cs	cs
+C_INT_id	C_STR_node	C_INT_enabled	C_STR_hint
+c	c	c	c
 int	string	int	string
 CfgID	Node	Enabled	Hint
 id	node	enabled	hint

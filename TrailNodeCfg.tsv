@@ -1,5 +1,5 @@
-A_INT_id	A_INT_parent	A_FLT_x	A_FLT_y	A_FLT_wide_x	A_FLT_wide_y
-cs	cs	cs	cs	cs	cs
+C_INT_id	C_INT_parent	C_FLT_x	C_FLT_y	C_FLT_wide_x	C_FLT_wide_y
+c	c	c	c	c	c
 int	int	float	float	float	float
 CfgID	Parent	X	Y	WideX	WideY
 id	parent	x	y	wide_x	wide_y

@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_icon	A_STR_alternate_icon
-cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_icon	C_STR_alternate_icon
+c	c	c	c
 int	string	string	string
 CfgID	Name	Icon	AlternateIcon
 id	name	icon	alternate_icon

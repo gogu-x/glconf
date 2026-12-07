@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_art	A_STR_caption	A_STR_tint	A_INT_effect_mask	A_INT_min_targets	A_INT_priority
-cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_art	C_STR_caption	C_STR_tint	C_INT_effect_mask	C_INT_min_targets	C_INT_priority
+c	c	c	c	c	c	c	c
 int	string	string	string	string	int	int	int
 CfgID	Name	Art	Caption	Tint	EffectMask	MinTargets	Priority
 id	name	art	caption	tint	effect_mask	min_targets	priority

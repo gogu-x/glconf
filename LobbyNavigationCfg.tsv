@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_icon	A_STR_control	A_INT_size	A_FLT_offset
-cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_icon	C_STR_control	C_INT_size	C_FLT_offset
+c	c	c	c	c	c
 int	string	string	string	int	float
 CfgID	Name	Icon	Control	Size	Offset
 id	name	icon	control	size	offset

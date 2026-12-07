@@ -1,5 +1,5 @@
-A_INT_id	A_STR_title	A_STR_scene	A_STR_tint
-cs	cs	cs	cs
+C_INT_id	C_STR_title	C_STR_scene	C_STR_tint
+c	c	c	c
 int	string	string	string
 CfgID	Title	Scene	Tint
 id	title	scene	tint

@@ -1,10 +1,10 @@
-A_INT_id	A_INT_initial_realm	A_INT_offline_seconds	A_INT_cooldown_ms
-cs	cs	cs	cs
-int	int	int	int
-CfgID	InitialRealm	OfflineSeconds	CooldownMS
-id	initial_realm	offline_seconds	cooldown_ms
-			
-规则编号	初始境界	最大结算秒数	操作间隔毫秒
-			
-			
-1	1	28800	350
+A_INT_id	A_INT_initial_realm	A_INT_offline_seconds
+cs	cs	cs
+int	int	int
+CfgID	InitialRealm	OfflineSeconds
+id	initial_realm	offline_seconds
+		
+规则编号	初始境界	最大结算秒数
+		
+		
+1	1	28800

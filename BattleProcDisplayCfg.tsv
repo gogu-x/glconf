@@ -1,5 +1,5 @@
-A_INT_id	A_STR_art	A_STR_name	A_FLT_duration	A_STR_tint
-cs	cs	cs	cs	cs
+C_INT_id	C_STR_art	C_STR_name	C_FLT_duration	C_STR_tint
+c	c	c	c	c
 int	string	string	float	string
 CfgID	Art	Name	Duration	Tint
 id	art	name	duration	tint

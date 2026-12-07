@@ -1,105 +1,105 @@
-A_INT_id	A_INT_branch_id	A_INT_ui_index	A_INT_parent_id	A_INT_point_cost	A_BOL_is_root	A_STR_name	A_STR_effect	A_STR_icon_key	S_INT_max_hp_permille	S_INT_attack_permille	S_INT_defense_permille	S_INT_speed_permille
-cs	cs	cs	cs	cs	cs	cs	cs	cs	s	s	s	s
-int	int	int	int	int	bool	string	string	string	int	int	int	int
-CfgID	BranchID	UIIndex	ParentID	PointCost	IsRoot	Name	Effect	IconKey	MaxHpPermille	AttackPermille	DefensePermille	SpeedPermille
-id	branch_id	ui_index	parent_id	point_cost	is_root	name	effect	icon_key	max_hp_permille	attack_permille	defense_permille	speed_permille
-												
-天赋节点ID	所属流派ID	流派内布局序号	前置节点ID，-1无前置	学习消耗天赋点数	是否免费根节点	天赋名称	天赋实际效果描述	天赋图标键	生命千分比增幅	攻击千分比增幅	防御千分比增幅	速度千分比增幅
-												
-												
-0	0	0	-1	0	1	剑心初醒	流派根基	sword	0	0	0	0
-1	0	1	0	1	0	裂空	攻击 +0.8%	speed	0	8	0	0
-2	0	2	0	1	0	追击	速度 +0.8%	jade_spiral	0	0	0	8
-3	0	3	0	1	0	破甲	攻击 +0.8%	flame	0	8	0	0
-4	0	4	1	1	0	碎星	攻击 +0.8%	shield	0	8	0	0
-5	0	5	1	1	0	剑气	速度 +0.8%	attack_aoe	0	0	0	8
-6	0	6	2	1	0	锋锐	攻击 +1.0%	healing	0	10	0	0
-7	0	7	2	1	0	绝影	攻击 +1.0%	talent	0	10	0	0
-8	0	8	3	1	0	乱刃	速度 +1.0%	sword	0	0	0	10
-9	0	9	3	1	0	斩星	攻击 +1.0%	flame	0	10	0	0
-10	0	10	4	1	0	穿云	攻击 +1.0%	jade_spiral	0	10	0	0
-11	0	11	5	1	0	回风	速度 +1.0%	speed	0	0	0	10
-12	0	12	6	1	0	破军	攻击 +1.2%	shield	0	12	0	0
-13	0	13	7	1	0	刃舞	攻击 +1.2%	attack_aoe	0	12	0	0
-14	0	14	8	1	0	追魂	速度 +1.2%	healing	0	0	0	12
-15	0	15	9	1	0	剑域	攻击 +1.2%	talent	0	12	0	0
-16	0	16	10	1	0	天锋	攻击 +1.2%	sword	0	12	0	0
-17	0	17	10	1	0	斩岳	速度 +1.2%	flame	0	0	0	12
-18	0	18	11	1	0	碎星诀	攻击 +1.4%	jade_spiral	0	14	0	0
-19	0	19	12	1	0	杀心	攻击 +1.4%	speed	0	14	0	0
-20	0	20	13	1	0	剑魄	速度 +1.4%	shield	0	0	0	14
-21	0	21	14	1	0	万剑	攻击 +1.4%	attack_aoe	0	14	0	0
-22	0	22	14	1	0	归宗	攻击 +1.4%	healing	0	14	0	0
-23	0	23	15	1	0	斩天	速度 +1.4%	talent	0	0	0	14
-24	1	0	-1	0	1	灵泉初涌	流派根基	sword	0	0	0	0
-25	1	1	24	1	0	潮生	生命 +0.8%	speed	8	0	0	0
-26	1	2	24	1	0	凝神	攻击 +0.8%	jade_spiral	0	8	0	0
-27	1	3	24	1	0	回气	生命 +0.8%	flame	8	0	0	0
-28	1	4	25	1	0	引潮	生命 +0.8%	shield	8	0	0	0
-29	1	5	25	1	0	聚灵	攻击 +0.8%	attack_aoe	0	8	0	0
-30	1	6	26	1	0	水行	生命 +1.0%	healing	10	0	0	0
-31	1	7	26	1	0	静心	生命 +1.0%	talent	10	0	0	0
-32	1	8	27	1	0	灵涌	攻击 +1.0%	sword	0	10	0	0
-33	1	9	27	1	0	玄水	生命 +1.0%	flame	10	0	0	0
-34	1	10	28	1	0	术法精通	生命 +1.0%	jade_spiral	10	0	0	0
-35	1	11	29	1	0	灵息	攻击 +1.0%	speed	0	10	0	0
-36	1	12	30	1	0	灵脉	生命 +1.2%	shield	12	0	0	0
-37	1	13	31	1	0	清心诀	生命 +1.2%	attack_aoe	12	0	0	0
-38	1	14	32	1	0	通玄	攻击 +1.2%	healing	0	12	0	0
-39	1	15	33	1	0	引雷	生命 +1.2%	talent	12	0	0	0
-40	1	16	34	1	0	灵台	生命 +1.2%	sword	12	0	0	0
-41	1	17	34	1	0	五行	攻击 +1.2%	flame	0	12	0	0
-42	1	18	35	1	0	气海	生命 +1.4%	jade_spiral	14	0	0	0
-43	1	19	36	1	0	结界	生命 +1.4%	speed	14	0	0	0
-44	1	20	37	1	0	归元	攻击 +1.4%	shield	0	14	0	0
-45	1	21	38	1	0	太虚	生命 +1.4%	attack_aoe	14	0	0	0
-46	1	22	38	1	0	万法	生命 +1.4%	healing	14	0	0	0
-47	1	23	39	1	0	万法归元	攻击 +1.4%	talent	0	14	0	0
-48	2	0	-1	0	1	磐石心诀	流派根基	sword	0	0	0	0
-49	2	1	48	1	0	固本	防御 +0.8%	speed	0	0	8	0
-50	2	2	48	1	0	护体	生命 +0.8%	jade_spiral	8	0	0	0
-51	2	3	48	1	0	守心	防御 +0.8%	flame	0	0	8	0
-52	2	4	49	1	0	厚土	防御 +0.8%	shield	0	0	8	0
-53	2	5	49	1	0	回春	生命 +0.8%	attack_aoe	8	0	0	0
-54	2	6	50	1	0	卸劲	防御 +1.0%	healing	0	0	10	0
-55	2	7	50	1	0	铁骨	防御 +1.0%	talent	0	0	10	0
-56	2	8	51	1	0	生息	生命 +1.0%	sword	10	0	0	0
-57	2	9	51	1	0	坚韧	防御 +1.0%	flame	0	0	10	0
-58	2	10	52	1	0	山岳	防御 +1.0%	jade_spiral	0	0	10	0
-59	2	11	53	1	0	金刚	生命 +1.0%	speed	10	0	0	0
-60	2	12	54	1	0	守御	防御 +1.2%	shield	0	0	12	0
-61	2	13	55	1	0	不动	防御 +1.2%	attack_aoe	0	0	12	0
-62	2	14	56	1	0	玄机	生命 +1.2%	healing	12	0	0	0
-63	2	15	57	1	0	镇岳	防御 +1.2%	talent	0	0	12	0
-64	2	16	58	1	0	护体金身	防御 +1.2%	sword	0	0	12	0
-65	2	17	58	1	0	长生	生命 +1.2%	flame	12	0	0	0
-66	2	18	59	1	0	固魂	防御 +1.4%	jade_spiral	0	0	14	0
-67	2	19	60	1	0	玄武	防御 +1.4%	speed	0	0	14	0
-68	2	20	61	1	0	地脉	生命 +1.4%	shield	14	0	0	0
-69	2	21	62	1	0	灵甲	防御 +1.4%	attack_aoe	0	0	14	0
-70	2	22	62	1	0	不坏	防御 +1.4%	healing	0	0	14	0
-71	2	23	63	1	0	玄武镇岳	生命 +1.4%	talent	14	0	0	0
-72	3	0	-1	0	1	轻身诀	流派根基	sword	0	0	0	0
-73	3	1	72	1	0	逐风	速度 +0.8%	speed	0	0	0	8
-74	3	2	72	1	0	灵步	防御 +0.8%	jade_spiral	0	0	8	0
-75	3	3	72	1	0	先机	速度 +0.8%	flame	0	0	0	8
-76	3	4	73	1	0	踏雪	速度 +0.8%	shield	0	0	0	8
-77	3	5	73	1	0	回身	防御 +0.8%	attack_aoe	0	0	8	0
-78	3	6	74	1	0	疾行	速度 +1.0%	healing	0	0	0	10
-79	3	7	74	1	0	流云	速度 +1.0%	talent	0	0	0	10
-80	3	8	75	1	0	闪转	防御 +1.0%	sword	0	0	10	0
-81	3	9	75	1	0	逍遥游	速度 +1.0%	flame	0	0	0	10
-82	3	10	76	1	0	风息	速度 +1.0%	jade_spiral	0	0	0	10
-83	3	11	77	1	0	掠影	防御 +1.0%	speed	0	0	10	0
-84	3	12	78	1	0	踏虚	速度 +1.2%	shield	0	0	0	12
-85	3	13	79	1	0	乘风	速度 +1.2%	attack_aoe	0	0	0	12
-86	3	14	80	1	0	风遁	防御 +1.2%	healing	0	0	12	0
-87	3	15	81	1	0	天涯步	速度 +1.2%	talent	0	0	0	12
-88	3	16	82	1	0	幻影	速度 +1.2%	sword	0	0	0	12
-89	3	17	82	1	0	踏星	防御 +1.2%	flame	0	0	12	0
-90	3	18	83	1	0	追风	速度 +1.4%	jade_spiral	0	0	0	14
-91	3	19	84	1	0	化影	速度 +1.4%	speed	0	0	0	14
-92	3	20	85	1	0	凌波	防御 +1.4%	shield	0	0	14	0
-93	3	21	86	1	0	御风	速度 +1.4%	attack_aoe	0	0	0	14
-94	3	22	86	1	0	无痕	速度 +1.4%	healing	0	0	0	14
-95	3	23	87	1	0	天涯咫尺	防御 +1.4%	talent	0	0	14	0
+A_INT_id	A_INT_branch_id	A_INT_ui_index	A_INT_parent_id	A_INT_point_cost	A_BOL_is_root	A_STR_name	A_STR_effect	A_STR_icon_key	S_ARR_buffs
+cs	cs	cs	cs	cs	cs	cs	cs	cs	s
+int	int	int	int	int	bool	string	string	string	TypIDVal[]
+CfgID	BranchID	UIIndex	ParentID	PointCost	IsRoot	Name	Effect	IconKey	Buffs
+id	branch_id	ui_index	parent_id	point_cost	is_root	name	effect	icon_key	buffs
+									TypIDVal_P_cspb
+天赋节点ID	所属流派ID	流派内布局序号	前置节点ID，-1无前置	学习消耗天赋点数	是否免费根节点	天赋名称	天赋实际效果描述	天赋图标键	属性词条列表 (Typ=buff; Id=BuffCfg.id; Val=数值)
+									
+									
+0	0	0	-1	0	1	剑心初醒	流派根基	sword	[]
+1	0	1	0	1	0	裂空	攻击 +0.8%	speed	[{"typ":"buff","id":202,"val":8,"pro":0}]
+2	0	2	0	1	0	追击	速度 +0.8%	jade_spiral	[{"typ":"buff","id":402,"val":8,"pro":0}]
+3	0	3	0	1	0	破甲	攻击 +0.8%	flame	[{"typ":"buff","id":202,"val":8,"pro":0}]
+4	0	4	1	1	0	碎星	攻击 +0.8%	shield	[{"typ":"buff","id":202,"val":8,"pro":0}]
+5	0	5	1	1	0	剑气	速度 +0.8%	attack_aoe	[{"typ":"buff","id":402,"val":8,"pro":0}]
+6	0	6	2	1	0	锋锐	攻击 +1.0%	healing	[{"typ":"buff","id":202,"val":10,"pro":0}]
+7	0	7	2	1	0	绝影	攻击 +1.0%	talent	[{"typ":"buff","id":202,"val":10,"pro":0}]
+8	0	8	3	1	0	乱刃	速度 +1.0%	sword	[{"typ":"buff","id":402,"val":10,"pro":0}]
+9	0	9	3	1	0	斩星	攻击 +1.0%	flame	[{"typ":"buff","id":202,"val":10,"pro":0}]
+10	0	10	4	1	0	穿云	攻击 +1.0%	jade_spiral	[{"typ":"buff","id":202,"val":10,"pro":0}]
+11	0	11	5	1	0	回风	速度 +1.0%	speed	[{"typ":"buff","id":402,"val":10,"pro":0}]
+12	0	12	6	1	0	破军	攻击 +1.2%	shield	[{"typ":"buff","id":202,"val":12,"pro":0}]
+13	0	13	7	1	0	刃舞	攻击 +1.2%	attack_aoe	[{"typ":"buff","id":202,"val":12,"pro":0}]
+14	0	14	8	1	0	追魂	速度 +1.2%	healing	[{"typ":"buff","id":402,"val":12,"pro":0}]
+15	0	15	9	1	0	剑域	攻击 +1.2%	talent	[{"typ":"buff","id":202,"val":12,"pro":0}]
+16	0	16	10	1	0	天锋	攻击 +1.2%	sword	[{"typ":"buff","id":202,"val":12,"pro":0}]
+17	0	17	10	1	0	斩岳	速度 +1.2%	flame	[{"typ":"buff","id":402,"val":12,"pro":0}]
+18	0	18	11	1	0	碎星诀	攻击 +1.4%	jade_spiral	[{"typ":"buff","id":202,"val":14,"pro":0}]
+19	0	19	12	1	0	杀心	攻击 +1.4%	speed	[{"typ":"buff","id":202,"val":14,"pro":0}]
+20	0	20	13	1	0	剑魄	速度 +1.4%	shield	[{"typ":"buff","id":402,"val":14,"pro":0}]
+21	0	21	14	1	0	万剑	攻击 +1.4%	attack_aoe	[{"typ":"buff","id":202,"val":14,"pro":0}]
+22	0	22	14	1	0	归宗	攻击 +1.4%	healing	[{"typ":"buff","id":202,"val":14,"pro":0}]
+23	0	23	15	1	0	斩天	速度 +1.4%	talent	[{"typ":"buff","id":402,"val":14,"pro":0}]
+24	1	0	-1	0	1	灵泉初涌	流派根基	sword	[]
+25	1	1	24	1	0	潮生	生命 +0.8%	speed	[{"typ":"buff","id":102,"val":8,"pro":0}]
+26	1	2	24	1	0	凝神	攻击 +0.8%	jade_spiral	[{"typ":"buff","id":202,"val":8,"pro":0}]
+27	1	3	24	1	0	回气	生命 +0.8%	flame	[{"typ":"buff","id":102,"val":8,"pro":0}]
+28	1	4	25	1	0	引潮	生命 +0.8%	shield	[{"typ":"buff","id":102,"val":8,"pro":0}]
+29	1	5	25	1	0	聚灵	攻击 +0.8%	attack_aoe	[{"typ":"buff","id":202,"val":8,"pro":0}]
+30	1	6	26	1	0	水行	生命 +1.0%	healing	[{"typ":"buff","id":102,"val":10,"pro":0}]
+31	1	7	26	1	0	静心	生命 +1.0%	talent	[{"typ":"buff","id":102,"val":10,"pro":0}]
+32	1	8	27	1	0	灵涌	攻击 +1.0%	sword	[{"typ":"buff","id":202,"val":10,"pro":0}]
+33	1	9	27	1	0	玄水	生命 +1.0%	flame	[{"typ":"buff","id":102,"val":10,"pro":0}]
+34	1	10	28	1	0	术法精通	生命 +1.0%	jade_spiral	[{"typ":"buff","id":102,"val":10,"pro":0}]
+35	1	11	29	1	0	灵息	攻击 +1.0%	speed	[{"typ":"buff","id":202,"val":10,"pro":0}]
+36	1	12	30	1	0	灵脉	生命 +1.2%	shield	[{"typ":"buff","id":102,"val":12,"pro":0}]
+37	1	13	31	1	0	清心诀	生命 +1.2%	attack_aoe	[{"typ":"buff","id":102,"val":12,"pro":0}]
+38	1	14	32	1	0	通玄	攻击 +1.2%	healing	[{"typ":"buff","id":202,"val":12,"pro":0}]
+39	1	15	33	1	0	引雷	生命 +1.2%	talent	[{"typ":"buff","id":102,"val":12,"pro":0}]
+40	1	16	34	1	0	灵台	生命 +1.2%	sword	[{"typ":"buff","id":102,"val":12,"pro":0}]
+41	1	17	34	1	0	五行	攻击 +1.2%	flame	[{"typ":"buff","id":202,"val":12,"pro":0}]
+42	1	18	35	1	0	气海	生命 +1.4%	jade_spiral	[{"typ":"buff","id":102,"val":14,"pro":0}]
+43	1	19	36	1	0	结界	生命 +1.4%	speed	[{"typ":"buff","id":102,"val":14,"pro":0}]
+44	1	20	37	1	0	归元	攻击 +1.4%	shield	[{"typ":"buff","id":202,"val":14,"pro":0}]
+45	1	21	38	1	0	太虚	生命 +1.4%	attack_aoe	[{"typ":"buff","id":102,"val":14,"pro":0}]
+46	1	22	38	1	0	万法	生命 +1.4%	healing	[{"typ":"buff","id":102,"val":14,"pro":0}]
+47	1	23	39	1	0	万法归元	攻击 +1.4%	talent	[{"typ":"buff","id":202,"val":14,"pro":0}]
+48	2	0	-1	0	1	磐石心诀	流派根基	sword	[]
+49	2	1	48	1	0	固本	防御 +0.8%	speed	[{"typ":"buff","id":302,"val":8,"pro":0}]
+50	2	2	48	1	0	护体	生命 +0.8%	jade_spiral	[{"typ":"buff","id":102,"val":8,"pro":0}]
+51	2	3	48	1	0	守心	防御 +0.8%	flame	[{"typ":"buff","id":302,"val":8,"pro":0}]
+52	2	4	49	1	0	厚土	防御 +0.8%	shield	[{"typ":"buff","id":302,"val":8,"pro":0}]
+53	2	5	49	1	0	回春	生命 +0.8%	attack_aoe	[{"typ":"buff","id":102,"val":8,"pro":0}]
+54	2	6	50	1	0	卸劲	防御 +1.0%	healing	[{"typ":"buff","id":302,"val":10,"pro":0}]
+55	2	7	50	1	0	铁骨	防御 +1.0%	talent	[{"typ":"buff","id":302,"val":10,"pro":0}]
+56	2	8	51	1	0	生息	生命 +1.0%	sword	[{"typ":"buff","id":102,"val":10,"pro":0}]
+57	2	9	51	1	0	坚韧	防御 +1.0%	flame	[{"typ":"buff","id":302,"val":10,"pro":0}]
+58	2	10	52	1	0	山岳	防御 +1.0%	jade_spiral	[{"typ":"buff","id":302,"val":10,"pro":0}]
+59	2	11	53	1	0	金刚	生命 +1.0%	speed	[{"typ":"buff","id":102,"val":10,"pro":0}]
+60	2	12	54	1	0	守御	防御 +1.2%	shield	[{"typ":"buff","id":302,"val":12,"pro":0}]
+61	2	13	55	1	0	不动	防御 +1.2%	attack_aoe	[{"typ":"buff","id":302,"val":12,"pro":0}]
+62	2	14	56	1	0	玄机	生命 +1.2%	healing	[{"typ":"buff","id":102,"val":12,"pro":0}]
+63	2	15	57	1	0	镇岳	防御 +1.2%	talent	[{"typ":"buff","id":302,"val":12,"pro":0}]
+64	2	16	58	1	0	护体金身	防御 +1.2%	sword	[{"typ":"buff","id":302,"val":12,"pro":0}]
+65	2	17	58	1	0	长生	生命 +1.2%	flame	[{"typ":"buff","id":102,"val":12,"pro":0}]
+66	2	18	59	1	0	固魂	防御 +1.4%	jade_spiral	[{"typ":"buff","id":302,"val":14,"pro":0}]
+67	2	19	60	1	0	玄武	防御 +1.4%	speed	[{"typ":"buff","id":302,"val":14,"pro":0}]
+68	2	20	61	1	0	地脉	生命 +1.4%	shield	[{"typ":"buff","id":102,"val":14,"pro":0}]
+69	2	21	62	1	0	灵甲	防御 +1.4%	attack_aoe	[{"typ":"buff","id":302,"val":14,"pro":0}]
+70	2	22	62	1	0	不坏	防御 +1.4%	healing	[{"typ":"buff","id":302,"val":14,"pro":0}]
+71	2	23	63	1	0	玄武镇岳	生命 +1.4%	talent	[{"typ":"buff","id":102,"val":14,"pro":0}]
+72	3	0	-1	0	1	轻身诀	流派根基	sword	[]
+73	3	1	72	1	0	逐风	速度 +0.8%	speed	[{"typ":"buff","id":402,"val":8,"pro":0}]
+74	3	2	72	1	0	灵步	防御 +0.8%	jade_spiral	[{"typ":"buff","id":302,"val":8,"pro":0}]
+75	3	3	72	1	0	先机	速度 +0.8%	flame	[{"typ":"buff","id":402,"val":8,"pro":0}]
+76	3	4	73	1	0	踏雪	速度 +0.8%	shield	[{"typ":"buff","id":402,"val":8,"pro":0}]
+77	3	5	73	1	0	回身	防御 +0.8%	attack_aoe	[{"typ":"buff","id":302,"val":8,"pro":0}]
+78	3	6	74	1	0	疾行	速度 +1.0%	healing	[{"typ":"buff","id":402,"val":10,"pro":0}]
+79	3	7	74	1	0	流云	速度 +1.0%	talent	[{"typ":"buff","id":402,"val":10,"pro":0}]
+80	3	8	75	1	0	闪转	防御 +1.0%	sword	[{"typ":"buff","id":302,"val":10,"pro":0}]
+81	3	9	75	1	0	逍遥游	速度 +1.0%	flame	[{"typ":"buff","id":402,"val":10,"pro":0}]
+82	3	10	76	1	0	风息	速度 +1.0%	jade_spiral	[{"typ":"buff","id":402,"val":10,"pro":0}]
+83	3	11	77	1	0	掠影	防御 +1.0%	speed	[{"typ":"buff","id":302,"val":10,"pro":0}]
+84	3	12	78	1	0	踏虚	速度 +1.2%	shield	[{"typ":"buff","id":402,"val":12,"pro":0}]
+85	3	13	79	1	0	乘风	速度 +1.2%	attack_aoe	[{"typ":"buff","id":402,"val":12,"pro":0}]
+86	3	14	80	1	0	风遁	防御 +1.2%	healing	[{"typ":"buff","id":302,"val":12,"pro":0}]
+87	3	15	81	1	0	天涯步	速度 +1.2%	talent	[{"typ":"buff","id":402,"val":12,"pro":0}]
+88	3	16	82	1	0	幻影	速度 +1.2%	sword	[{"typ":"buff","id":402,"val":12,"pro":0}]
+89	3	17	82	1	0	踏星	防御 +1.2%	flame	[{"typ":"buff","id":302,"val":12,"pro":0}]
+90	3	18	83	1	0	追风	速度 +1.4%	jade_spiral	[{"typ":"buff","id":402,"val":14,"pro":0}]
+91	3	19	84	1	0	化影	速度 +1.4%	speed	[{"typ":"buff","id":402,"val":14,"pro":0}]
+92	3	20	85	1	0	凌波	防御 +1.4%	shield	[{"typ":"buff","id":302,"val":14,"pro":0}]
+93	3	21	86	1	0	御风	速度 +1.4%	attack_aoe	[{"typ":"buff","id":402,"val":14,"pro":0}]
+94	3	22	86	1	0	无痕	速度 +1.4%	healing	[{"typ":"buff","id":402,"val":14,"pro":0}]
+95	3	23	87	1	0	天涯咫尺	防御 +1.4%	talent	[{"typ":"buff","id":302,"val":14,"pro":0}]

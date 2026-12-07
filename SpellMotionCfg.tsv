@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_source	A_FLT_release
-cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_source	C_FLT_release
+c	c	c	c
 int	string	string	float
 CfgID	Name	Source	Release
 id	name	source	release

@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_INT_node	A_FLT_height	A_STR_tint	A_STR_wx_tint	A_STR_main_model	A_STR_wx_model	A_INT_stage_id
-cs	cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_name	C_INT_node	C_FLT_height	C_STR_tint	C_STR_wx_tint	C_STR_main_model	C_STR_wx_model	C_INT_stage_id
+c	c	c	c	c	c	c	c	c
 int	string	int	float	string	string	string	string	int
 CfgID	Name	Node	Height	Tint	WxTint	MainModel	WxModel	StageID
 id	name	node	height	tint	wx_tint	main_model	wx_model	stage_id

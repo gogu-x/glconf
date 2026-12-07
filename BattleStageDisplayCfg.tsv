@@ -1,5 +1,5 @@
-A_INT_id	A_STR_scene
-cs	cs
+C_INT_id	C_STR_scene
+c	c
 int	string
 CfgID	Scene
 id	scene

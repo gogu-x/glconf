@@ -1,5 +1,5 @@
-A_INT_id	A_STR_paper	A_STR_ink	A_STR_muted	A_STR_jade	A_STR_blue	A_STR_gold	A_STR_cinnabar	A_STR_line_color
-cs	cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_paper	C_STR_ink	C_STR_muted	C_STR_jade	C_STR_blue	C_STR_gold	C_STR_cinnabar	C_STR_line_color
+c	c	c	c	c	c	c	c	c
 int	string	string	string	string	string	string	string	string
 CfgID	Paper	Ink	Muted	Jade	Blue	Gold	Cinnabar	LineColor
 id	paper	ink	muted	jade	blue	gold	cinnabar	line_color

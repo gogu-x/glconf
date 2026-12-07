@@ -1,0 +1,17 @@
+A_INT_id	A_STR_name	A_INT_attr	A_INT_value_type	A_STR_icon_key
+cs	cs	cs	cs	cs
+int	string	int	int	string
+CfgID	Name	Attr	ValueType	IconKey
+id	name	attr	value_type	icon_key
+				
+属性词条编号，属性编号×100+数值类型	词条名称	作用的战斗属性，对应 BattleAttributeDisplayCfg.id	数值类型：1=固定值；2=千分比加成	图标
+				
+				
+101	生命	1	1	health
+102	生命加成	1	2	health
+201	攻击	2	1	attack
+202	攻击加成	2	2	attack
+301	防御	3	1	defense
+302	防御加成	3	2	defense
+401	速度	4	1	speed
+402	速度加成	4	2	speed

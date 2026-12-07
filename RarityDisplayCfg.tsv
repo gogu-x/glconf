@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_tint
-cs	cs	cs
+C_INT_id	C_STR_name	C_STR_tint
+c	c	c
 int	string	string
 CfgID	Name	Tint
 id	name	tint

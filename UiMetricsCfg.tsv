@@ -1,5 +1,5 @@
-A_INT_id	A_FLT_text_scale	A_FLT_top_padding	A_FLT_footer_height	A_INT_min_button_size
-cs	cs	cs	cs	cs
+C_INT_id	C_FLT_text_scale	C_FLT_top_padding	C_FLT_footer_height	C_INT_min_button_size
+c	c	c	c	c
 int	float	float	float	int
 CfgID	TextScale	TopPadding	FooterHeight	MinButtonSize
 id	text_scale	top_padding	footer_height	min_button_size

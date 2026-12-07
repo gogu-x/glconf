@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_art	A_STR_description	A_INT_menu_order	A_STR_empty_text	A_STR_background	A_STR_scene
-cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_art	C_STR_description	C_INT_menu_order	C_STR_empty_text	C_STR_background	C_STR_scene
+c	c	c	c	c	c	c	c
 int	string	string	string	int	string	string	string
 CfgID	Name	Art	Description	MenuOrder	EmptyText	Background	Scene
 id	name	art	description	menu_order	empty_text	background	scene
@@ -8,7 +8,7 @@ id	name	art	description	menu_order	empty_text	background	scene
 							
 							
 0	修炼	cultivation	灵根与天赋	0		page-mist	scene-cultivation
-1	背包	inventory	查看背包	1	当前背包服务尚未接入，已同步的装备可在灵器仓库查看	page-jade-coffer	scene-study
+1	背包	inventory	查看背包	1	暂无物品	page-jade-coffer	scene-study
 2	仙途指引	quest	玩法指引	2		page-route-scroll	scene-study
 3	宗门	sect		3	宗门列表、成员与公告尚未接入	page-sect-gate	scene-study
 4	活动	activity		4	暂无开放活动	page-lanterns	scene-chest

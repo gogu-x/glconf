@@ -1,5 +1,5 @@
-A_INT_id	A_STR_name	A_STR_title	A_STR_figure	A_STR_scene	A_STR_portrait	A_STR_avatar	A_STR_lobby_figure	A_STR_lobby_avatar
-cs	cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_name	C_STR_title	C_STR_figure	C_STR_scene	C_STR_portrait	C_STR_avatar	C_STR_lobby_figure	C_STR_lobby_avatar
+c	c	c	c	c	c	c	c	c
 int	string	string	string	string	string	string	string	string
 CfgID	Name	Title	Figure	Scene	Portrait	Avatar	LobbyFigure	LobbyAvatar
 id	name	title	figure	scene	portrait	avatar	lobby_figure	lobby_avatar

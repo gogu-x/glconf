@@ -1,5 +1,5 @@
-A_INT_id	A_STR_page	A_INT_tab_id	A_STR_name	A_STR_icon
-cs	cs	cs	cs	cs
+C_INT_id	C_STR_page	C_INT_tab_id	C_STR_name	C_STR_icon
+c	c	c	c	c
 int	string	int	string	string
 CfgID	Page	TabID	Name	Icon
 id	page	tab_id	name	icon
@@ -7,13 +7,12 @@ id	page	tab_id	name	icon
 编号	页面	页内编号	名称	图标
 				
 				
-0	Inventory	0	全部	
+0	Inventory	0	普通资源	
 1	Inventory	1	装备	
-2	Inventory	2	材料	
-3	Inventory	3	消耗品	
+2	Inventory	2	魂玉	
 4	Task	0	主线	
 5	Task	1	每日	
-6	Task	2	成就	
+6	Task	2	每周	
 7	Rank	0	战力榜	
 8	Rank	1	秘境榜	
 9	Rank	2	宗门榜	

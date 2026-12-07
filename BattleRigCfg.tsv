@@ -1,5 +1,5 @@
-A_INT_id	A_STR_basic	A_STR_skill	A_STR_bless	A_STR_followup	A_STR_sweep	A_STR_idle	A_STR_guard	A_STR_death	A_STR_walk	A_STR_run	A_FLT_basic_release	A_FLT_skill_release	A_FLT_sweep_release	A_FLT_follow_release	A_FLT_bless_seconds	A_FLT_support_release	A_FLT_hammer_strike	A_FLT_hammer_heavy
-cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_basic	C_STR_skill	C_STR_bless	C_STR_followup	C_STR_sweep	C_STR_idle	C_STR_guard	C_STR_death	C_STR_walk	C_STR_run	C_FLT_basic_release	C_FLT_skill_release	C_FLT_sweep_release	C_FLT_follow_release	C_FLT_bless_seconds	C_FLT_support_release	C_FLT_hammer_strike	C_FLT_hammer_heavy
+c	c	c	c	c	c	c	c	c	c	c	c	c	c	c	c	c	c	c
 int	string	string	string	string	string	string	string	string	string	string	float	float	float	float	float	float	float	float
 CfgID	Basic	Skill	Bless	Followup	Sweep	Idle	Guard	Death	Walk	Run	BasicRelease	SkillRelease	SweepRelease	FollowRelease	BlessSeconds	SupportRelease	HammerStrike	HammerHeavy
 id	basic	skill	bless	followup	sweep	idle	guard	death	walk	run	basic_release	skill_release	sweep_release	follow_release	bless_seconds	support_release	hammer_strike	hammer_heavy

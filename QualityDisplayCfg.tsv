@@ -1,5 +1,5 @@
-A_INT_id	A_STR_key	A_STR_name
-cs	cs	cs
+C_INT_id	C_STR_key	C_STR_name
+c	c	c
 int	string	string
 CfgID	Key	Name
 id	key	name

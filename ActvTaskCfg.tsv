@@ -4,7 +4,7 @@ int	int	string	int	int[]	long	int	int	int	string
 CfgID	GroupID	Name	GoalType	GoalParams	Target	ResetType	RewardGroupID	Sort	Description
 id	group_id	name	goal_type	goal_params	target	reset_type	reward_group_id	sort	description
 									
-配置编号，表内唯一且大于零	任务组编号	任务名称	目标类型：1=有效登录天数；2=成功抽奖次数；3=成功兑换份数；待业务注册处理器	目标条件：类型1为空；类型2为奖池ID列表；类型3为商品ID列表；空列表表示本主活动范围内全部	目标值，必须大于零	重置类型：0=本期累计；1=服务器本地每日00点	关联 ActvRewardCfg.group_id，手动领取且每个任务周期只能领取一次	展示顺序	任务说明
+配置编号，表内唯一且大于零	任务组编号	任务名称	任务类型，全服统一编号，见 gogs/def/task_type.go：1=有效登录天数；2=活动抽奖次数；3=活动兑换份数；102=服用丹药；103=境界突破；104=穿戴装备；105=学习天赋；106=魂玉升级；107=魂玉洗练；108=战斗胜利	目标条件：类型2为奖池ID列表；类型3为商品ID列表；类型102为丹药资源编号列表；类型108为战斗类型列表；类型1必须为空；空列表表示不限，类型2、3为本主活动范围内全部	目标值，必须大于零	重置类型：0=本期累计；1=服务器本地每日00点	关联 ActvRewardCfg.group_id，手动领取且每个任务周期只能领取一次	展示顺序	任务说明
 									
 									
 10003001	1000003	每日登录	1	[]	1	1	100031	1	当天登录一次

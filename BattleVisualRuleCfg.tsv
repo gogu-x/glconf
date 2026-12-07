@@ -1,5 +1,5 @@
-A_INT_id	A_STR_hero_model	A_STR_stone_model	A_ARR_monster_models	A_FLT_trail_hero_height	A_FLT_engage_distance	A_STR_sanctum	A_STR_alternate	A_STR_trail	A_STR_wide_trail
-cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+C_INT_id	C_STR_hero_model	C_STR_stone_model	C_ARR_monster_models	C_FLT_trail_hero_height	C_FLT_engage_distance	C_STR_sanctum	C_STR_alternate	C_STR_trail	C_STR_wide_trail
+c	c	c	c	c	c	c	c	c	c
 int	string	string	string[]	float	float	string	string	string	string
 CfgID	HeroModel	StoneModel	MonsterModels	TrailHeroHeight	EngageDistance	Sanctum	Alternate	Trail	WideTrail
 id	hero_model	stone_model	monster_models	trail_hero_height	engage_distance	sanctum	alternate	trail	wide_trail

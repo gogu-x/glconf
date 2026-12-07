@@ -1,10 +1,10 @@
-A_INT_id	S_ARR_soul_jade_config_ids	S_ARR_equipped_soul_jade_config_ids	S_INT_soul_jade_level	S_LONG_soul_jade_essence	A_INT_soul_jade_slot_count
-cs	s	s	s	s	cs
-int	int[]	int[]	int	long	int
-CfgID	SoulJadeConfigIDs	EquippedSoulJadeConfigIDs	SoulJadeLevel	SoulJadeEssence	SoulJadeSlotCount
-id	soul_jade_config_ids	equipped_soul_jade_config_ids	soul_jade_level	soul_jade_essence	soul_jade_slot_count
-					
-初始化方案ID	初始魂玉库存定义ID列表	按槽位顺序排列的初始魂玉定义ID，0为空	初始魂玉等级	首次发放玉髓数量	通用魂玉槽位数
-					
-					
-1	[1,2,3,4,5,6,7,8,9,10]	[1,2,3,4,5,6]	1	100000	6
+A_INT_id	A_INT_essence_item_id	A_INT_soul_jade_slot_count
+cs	cs	cs
+int	int	int
+CfgID	EssenceItemID	SoulJadeSlotCount
+id	essence_item_id	soul_jade_slot_count
+		
+初始化方案ID	玉髓资源编号，对应 ItemCfg.id	通用魂玉槽位数
+		
+		
+1	2001	6

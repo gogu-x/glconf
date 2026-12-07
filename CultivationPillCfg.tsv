@@ -1,12 +1,12 @@
-A_INT_id	A_STR_name	A_STR_icon_key	A_INT_gain	A_INT_initial_count
-cs	cs	cs	cs	cs
-int	string	string	int	int
-CfgID	Name	IconKey	Gain	InitialCount
-id	name	icon_key	gain	initial_count
-				
-丹药编号	丹药名称	图标	获得修为	初始数量
-				
-				
-1	聚灵丹	cultivation_pill_1	120	3
-2	凝元丹	cultivation_pill_2	300	2
-3	太清丹	cultivation_pill_3	600	1
+A_INT_id	A_INT_gain
+cs	cs
+int	int
+CfgID	Gain
+id	gain
+	
+丹药资源编号，对应 ItemCfg.id	获得修为
+	
+	
+3001	120
+3002	300
+3003	600
