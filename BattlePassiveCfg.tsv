@@ -1,0 +1,21 @@
+C_INT_id	C_STR_name	S_INT_effect_type	S_INT_trigger_mode	A_ARR_source_passive_ids	S_INT_trigger_threshold	S_INT_gain_per_hit	S_INT_damage_coefficient_permille	S_INT_target_rule	S_INT_status_id	S_INT_status_target_rule	S_INT_bonus_damage_permille	S_INT_heal_coefficient_permille	S_INT_bonus_charge_gain	S_INT_trigger_every_n	S_INT_combo_window_ms	S_INT_require_target_debuff	S_INT_trigger_event	S_INT_trigger_relation	S_INT_trigger_chance_permille	S_INT_trigger_cooldown_ms	S_INT_heal_basis	C_STR_description
+cs	cs	s	s	cs	s	s	s	s	s	s	s	s	s	s	s	s	s	s	s	s	s	c
+int	string	int	int	int[]	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	string
+CfgID	Name	EffectType	TriggerMode	SourcePassiveIDs	TriggerThreshold	GainPerHit	DamageCoefficientPermille	TargetRule	StatusID	StatusTargetRule	BonusDamagePermille	HealCoefficientPermille	BonusChargeGain	TriggerEveryN	ComboWindowMS	RequireTargetDebuff	TriggerEvent	TriggerRelation	TriggerChancePermille	TriggerCooldownMS	HealBasis	Description
+id	name	effect_type	trigger_mode	source_passive_ids	trigger_threshold	gain_per_hit	damage_coefficient_permille	target_rule	status_id	status_target_rule	bonus_damage_permille	heal_coefficient_permille	bonus_charge_gain	trigger_every_n	combo_window_ms	require_target_debuff	trigger_event	trigger_relation	trigger_chance_permille	trigger_cooldown_ms	heal_basis	description
+
+战斗通用被动 ID	被动名称	战斗协议 EffectType 枚举值（双核联动填0），模式4填0或主效果类型	触发模式：1=命中积攒触发；2=修饰强化关联被动；3=监听关联被动触发联动，4=监听战斗事件	关联核心被动ID列表，对应本表id，模式4仅核心被动完成事件可选填	触发所需积攒值（仅模式1必填）	每次有效命中增加的积攒值（仅模式1必填）	触发伤害系数，千分比	战斗协议 TargetRule 枚举值	附加状态ID，对应 BattleStatusCfg.id	附加状态目标规则，对应 TargetRule 枚举值	强化追加伤害系数，千分比	触发治疗系数，千分比	联动为另一核心被动增加的积攒值	每第N次核心触发时生效，每次生效填1，不适用填0，模式4按事件计数，0与1均表示每次	双核共鸣时间窗口毫秒数，不适用填0	是否要求目标存在减速或控制状态：1=是；0=否	模式4监听事件，1=攻击实际命中（每次行动一次），2=受伤，3=暴击，4=实际回血，5=死亡，6=获得或刷新状态，7=核心被动完成	模式4事件关系，1=自身，2=其他友方，3=敌方，攻击、暴击和核心被动看来源，其余看目标	模式4触发概率，0=必定触发，1至1000按千分比计算	模式4触发冷却毫秒数，0=无限制	模式4治疗基数，0=自身攻击，1=事件实际数值（仅受伤、暴击、回血、死亡），2=自身最大生命值	被动触发条件与效果说明，供客户端展示
+
+
+1001	冰爆	4	1	[]	3	1	1500	2	0	0	0	0	0	0	0	0	0	0	0	0	0	普攻或技能每击伤一个敌人积攒 1 点。满 3 点时对全体敌人造成攻防差 150% 的伤害，每次出手最多触发一次。
+1002	天雷	5	1	[]	3	1	1500	2	0	0	0	0	0	0	0	0	0	0	0	0	0	普攻或技能每击伤一个敌人积攒 1 点。满 3 点时对全体敌人造成攻防差 150% 的伤害，每次出手最多触发一次。
+1003	凝霜	4	2	[1001]	0	0	0	2	10	2	0	0	0	1	0	0	0	0	0	0	0	冰爆结算后，全体敌人的速度降低 12 点，持续 2 秒。
+1004	碎冰	4	2	[1001]	0	0	0	2	0	0	800	0	0	1	0	1	0	0	0	0	0	冰爆命中已减速、眩晕或沉默的敌人时，对该目标的伤害系数从 150% 提高至 230%。
+1005	冰锥	4	3	[1001]	0	0	1200	1	0	0	0	0	0	1	0	0	0	0	0	0	0	冰爆结算后，追击站位最靠前的存活敌人，造成攻防差 120% 的伤害。
+1006	玄冰甲	4	3	[1001]	0	0	0	4	20	4	0	500	0	1	0	0	0	0	0	0	0	冰爆结算后，回复相当于自身攻击力 50% 的生命，并使自身防御提高 12 点，持续 3 秒。
+1007	疾雷	5	3	[1002]	0	0	0	4	5	4	0	0	0	1	0	0	0	0	0	0	0	天雷结算后，自身攻击和速度各提高 12 点，持续 3 秒。
+1008	感电	5	2	[1002]	0	0	0	2	15	2	0	0	0	1	0	0	0	0	0	0	0	天雷结算后，全体敌人的防御降低 8 点，持续 2 秒。
+1009	九霄劫	5	2	[1002]	0	0	0	2	0	0	1500	0	0	2	0	0	0	0	0	0	0	每触发 2 次天雷，第 2 次对全体敌人的伤害系数从 150% 提高至 300%。
+1010	雷殛	5	2	[1002]	0	0	0	1	2	1	0	0	0	1	0	0	0	0	0	0	0	天雷结算后，使站位最靠前的存活敌人沉默 2 秒。
+1011	霜雷引	0	3	[1001,1002]	0	0	0	4	0	0	0	0	1	1	0	0	0	0	0	0	0	冰爆和天雷同时装备时，一方触发后为另一方补充 1 点积攒值，最多积攒 3 点。
+1012	劫霜鸣	0	3	[1001,1002]	0	0	1800	2	1	2	0	0	0	1	3000	0	0	0	0	0	0	冰爆和天雷相隔不超过 3 秒触发时，对全体敌人造成攻防差 180% 的伤害并眩晕 2 秒。每对触发只共鸣一次。

@@ -1,5 +1,5 @@
 C_INT_id	C_INT_kind	C_INT_duration_turns	C_LONG_potency	C_ARR_modifier	C_LONG_duration_ms	C_LONG_interval_ms
-cs	cs	s	s	s	s	s
+cs	cs	s	s	cs	s	s
 int	int	int	long	TypIDVal[]	long	long
 CfgID	Kind	DurationTurns	Potency	Modifier	DurationMS	IntervalMS
 id	kind	duration_turns	potency	modifier	duration_ms	interval_ms

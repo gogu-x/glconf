@@ -1,11 +1,21 @@
-C_INT_id	C_STR_art	C_STR_name	C_FLT_duration	C_STR_tint
-c	c	c	c	c
-int	string	string	float	string
-CfgID	Art	Name	Duration	Tint
-id	art	name	duration	tint
-				
-编号	触发资源	特效名	持续秒数	颜色
-				
-				
-4	IceBurst	IceBurstEffect	0.48	#5CDBFF
-5	ThunderProc	ThunderEffect	0.48	#FFD13D
+C_INT_id	C_STR_art	C_STR_name	C_FLT_duration	C_STR_tint	C_STR_caption
+c	c	c	c	c	c
+int	string	string	float	string	string
+CfgID	Art	Name	Duration	Tint	Caption
+id	art	name	duration	tint	caption
+
+被动技能ID	主特效资源	特效名	持续秒数	提示颜色	提示短语
+
+
+1001	IceBurst	IceBurstEffect	0.48	#5CDBFF	群伤
+1002	ThunderProc	ThunderEffect	0.48	#FFD13D	群伤
+1003	IceBurst	FrostSlow	0.55	#9BECFF	减速
+1004	Slash	IceShatter	0.42	#C3F9FF	增伤
+1005	IceBurst	IceLance	0.46	#7EC5FF	追击
+1006	Shield	IceArmor	0.60	#93F3FF	回血增防
+1007	Gale	ThunderHaste	0.55	#FFDF70	增攻加速
+1008	Thunder	Shock	0.48	#FFB363	减防
+1009	ThunderProc	NineThunder	0.64	#FFE69D	增伤
+1010	Seal	ThunderSilence	0.56	#D7ABFF	沉默
+1011	IceBurst	FrostLink	0.54	#9AEADE	积攒
+1012	ThunderProc	FrostThunder	0.68	#D6CEFF	群伤眩晕
