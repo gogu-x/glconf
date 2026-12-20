@@ -4,7 +4,7 @@ int	string	int	int	string
 CfgID	Name	Attr	ValueType	IconKey
 id	name	attr	value_type	icon_key
 				
-属性词条编号，属性编号×100+数值类型	词条名称	作用的战斗属性，对应 BattleAttributeDisplayCfg.id	数值类型：1=固定值；2=千分比加成	图标
+属性词条编号，属性编号×100+数值类型	词条名称	属性编号。1 至 4 对应 BattleAttributeDisplayCfg.id，5 吸血，6 对首领增伤，7 冰爆伤害加成，8 天雷伤害加成，9 合道，仅放大同玉其他数值词条	数值类型：1=固定值；2=千分比加成	图标
 				
 				
 101	生命	1	1	health
@@ -15,3 +15,8 @@ id	name	attr	value_type	icon_key
 302	防御加成	3	2	defense
 401	速度	4	1	speed
 402	速度加成	4	2	speed
+502	吸血	5	2	health
+602	对首领增伤	6	2	attack
+702	冰爆伤害加成	7	2	attack
+802	天雷伤害加成	8	2	attack
+902	合道	9	2	speed

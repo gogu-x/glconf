@@ -1,5 +1,5 @@
 import unittest
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from config_source import config_records, read_config
@@ -83,6 +83,59 @@ class RealmMapTest(unittest.TestCase):
                         self.assertIn(kind, instances)
                         self.assertIn(item_id, instances[kind])
                         self.assertLessEqual(count, 10_000)  # Game 的 assets.MaxRewardInstances
+
+    def test_soul_jade_first_win_distribution(self):
+        rarity = {r["id"]: r["rarity"] for r in rows("SoulJadeCfg")}
+        self.assertEqual(Counter(rarity.values()), {"极品": 39, "神品": 41})
+        self.assertEqual({r["id"] for r in rows("ItemCfg") if r["type"] == 3}, set(rarity))
+        jade_points = {1, 2, 3, 4, 5, 6, 11, 12, 13, 26}
+        drops = Counter()
+        gates = Counter()
+        boss_drops = set()
+        monster_drops = set()
+        # 首胜记录按入口保存，共用布点方案时也要逐个入口计数。
+        for entry in self.maps:
+            with self.subTest(entry=entry["realm_id"]):
+                gated = bool(entry["require_boss_realm_id"] or entry["min_realm_id"])
+                gates[gated] += 1
+                points = self.layouts[entry["layout_id"]]
+                jades = [p for p in points if p["reward_id"] in rarity]
+                self.assertEqual({p["point_id"] for p in jades}, jade_points)
+                self.assertEqual({p["point_id"] for p in points if p["kind"] == "boss"}, {26})
+                for point in jades:
+                    self.assertEqual(point["count"], 1)
+                    self.assertNotEqual(point["kind"], "chest")
+                    if point["kind"] == "boss":
+                        self.assertEqual(rarity[point["reward_id"]], "神品")
+                        boss_drops.add(point["reward_id"])
+                    else:
+                        monster_drops.add(point["reward_id"])
+                ids = [p["reward_id"] for p in jades]
+                self.assertEqual(len(set(ids)), 10)
+                expected = {"极品": 6, "神品": 4} if gated else {"极品": 7, "神品": 3}
+                self.assertEqual(Counter(rarity[i] for i in ids), expected)
+                drops.update(ids)
+        self.assertEqual(gates, {False: 14, True: 10})
+        self.assertEqual(sum(drops.values()), 240)
+        self.assertEqual(set(drops), set(rarity))
+        self.assertEqual(len(boss_drops), len(self.maps))
+        self.assertEqual(monster_drops, set(rarity))
+        for item_id, quality in rarity.items():
+            with self.subTest(item_id=item_id, quality=quality):
+                self.assertIn(drops[item_id], (4, 5) if quality == "极品" else (2,))
+
+    def test_non_jade_reward_totals(self):
+        jades = {r["id"] for r in rows("SoulJadeCfg")}
+        for entry in self.maps:
+            with self.subTest(entry=entry["realm_id"]):
+                first_wins = Counter()
+                chests = Counter()
+                for point in self.layouts[entry["layout_id"]]:
+                    if point["reward_id"] not in jades:
+                        rewards = chests if point["kind"] == "chest" else first_wins
+                        rewards[point["reward_id"]] += point["count"]
+                self.assertEqual(first_wins, {2001: 410, 3001: 2, 3002: 2})
+                self.assertEqual(chests, {2001: 310, 3001: 3, 3002: 3, 3003: 1})
 
     def test_hidden_boss_and_all_rewards_are_reachable(self):
         for entry in self.maps:
