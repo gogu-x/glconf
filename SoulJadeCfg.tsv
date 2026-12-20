@@ -1,19 +1,29 @@
-A_INT_id	A_STR_rarity	S_INT_initial_attribute	S_INT_initial_permille
-cs	cs	s	s
-int	string	int	int
-CfgID	Rarity	InitialAttribute	InitialPermille
-id	rarity	initial_attribute	initial_permille
-			
-魂玉定义ID，对应 ItemCfg.id	魂玉品质显示	首次发放主词条，填千分比类型的 BuffCfg.id	首次发放主词条千分比数值
-			
-			
-5001	神品	202	12
-5002	神品	202	12
-5003	极品	302	12
-5004	极品	402	12
-5005	神品	202	12
-5006	极品	302	12
-5007	极品	402	12
-5008	极品	102	12
-5009	神品	202	12
-5010	神品	102	12
+A_INT_id	A_STR_rarity	A_INT_initial_attribute	S_INT_initial_permille	A_INT_innate_effect_id	A_INT_branch_a	A_INT_branch_b	C_ARR_suggested_links
+cs	cs	cs	s	cs	cs	cs	c
+int	string	int	int	int	int	int	int[]
+CfgID	Rarity	InitialAttribute	InitialPermille	InnateEffectID	BranchA	BranchB	SuggestedLinks
+id	rarity	initial_attribute	initial_permille	innate_effect_id	branch_a	branch_b	suggested_links
+
+魂玉定义ID，对应 ItemCfg.id	魂玉品质显示	首次发放主词条，填千分比类型的 BuffCfg.id	首次发放主词条千分比数值	自带战斗被动 BattlePassiveCfg.id，独立于词条，不参与升级洗练	第二格初始分支 SoulJadeEffectAffixCfg.id	第二格备选分支 SoulJadeEffectAffixCfg.id	推荐搭配的两条通用词条 ID，仅展示，需洗练获得
+
+
+5001	神品	202	12	1101	1201	1202	[2109,2103]
+5002	神品	202	12	1102	1203	1204	[2111,2103]
+5003	极品	302	12	1103	1205	1206	[2113,2110]
+5004	极品	402	12	1104	1207	1208	[2110,2103]
+5005	神品	202	12	1105	1209	1210	[2111,2109]
+5006	极品	302	12	1106	1211	1212	[2101,2102]
+5007	极品	402	12	1001	1005	1006	[1003,1004]
+5008	极品	102	12	1108	1215	1216	[2101,2102]
+5009	神品	202	12	1002	1009	1010	[1007,1008]
+5010	神品	102	12	1110	1219	1220	[2112,2111]
+5011	神品	102	12	1111	1221	1222	[2102,2104]
+5012	极品	202	12	1112	1223	1224	[2104,2101]
+5013	神品	302	12	1113	1225	1226	[2110,2113]
+5014	极品	402	12	1114	1227	1228	[2109,2110]
+5015	极品	202	12	1115	1229	1230	[2112,2111]
+5016	神品	202	12	1116	1231	1232	[2111,2109]
+5017	极品	402	12	1117	1233	1234	[2113,2110]
+5018	神品	102	12	1118	1235	1236	[2104,2102]
+5019	极品	402	12	1119	1237	1238	[2110,2103]
+5020	神品	302	12	1120	1239	1240	[2111,2109]

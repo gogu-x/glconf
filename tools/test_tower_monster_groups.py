@@ -4,17 +4,74 @@ from pathlib import Path
 from config_source import config_records, read_config
 
 
+def load_table(name):
+    return config_records(read_config(Path(__file__).resolve().parents[1] / (name + ".tsv")))
+
+
 class TowerMonsterGroupTest(unittest.TestCase):
-    def test_first_twenty_floors_keep_their_lead_monster(self):
-        source = Path(__file__).resolve().parents[1] / "BattleMonsterGroupCfg.tsv"
-        groups = {row["id"]: row["members"] for row in config_records(read_config(source))}
-        for floor in range(1, 21):
+    @classmethod
+    def setUpClass(cls):
+        cls.groups = {row["id"]: row["members"] for row in load_table("BattleMonsterGroupCfg")}
+        cls.monsters = {row["id"]: row for row in load_table("BattleMonsterCfg")}
+
+    def test_group_size_ramps_up_without_long_uniform_blocks(self):
+        sizes = [len(self.groups[f]) for f in range(1, 101)]
+        self.assertEqual(sizes[0], 1)
+        for floor, (before, after) in enumerate(zip(sizes, sizes[1:]), start=2):
+            self.assertLessEqual(abs(after - before), 1, f"floor {floor}")
+        for start in range(0, 100, 10):
+            self.assertGreater(len(set(sizes[start:start + 10])), 1)
+        self.assertLess(sum(sizes[:20]), sum(sizes[40:60]))
+        self.assertLess(sum(sizes[40:60]), sum(sizes[80:]))
+
+    def test_groups_use_the_current_realm_and_stagger_attacks(self):
+        self.assertTrue(set(range(1, 101)) <= self.groups.keys())
+        for floor in range(1, 101):
             with self.subTest(floor=floor):
-                self.assertEqual(
-                    [(m["typ"], m["id"], m["val"]) for m in groups[floor]],
-                    [("battle_monster", floor, 1)],
-                )
-        self.assertEqual([m["id"] for m in groups[21]], [21, 22, 23])
+                members = self.groups[floor]
+                ids = [m["id"] for m in members]
+                self.assertIn(len(ids), (1, 2, 3))
+                self.assertEqual(ids[0], floor)
+                self.assertEqual(len(ids), len(set(ids)))
+                self.assertEqual([m["val"] for m in members], list(range(1, len(ids) + 1)))
+                self.assertTrue(all(m["typ"] == "battle_monster" for m in members))
+                mobs = [self.monsters[i] for i in ids]
+                self.assertEqual({m["cultivation_realm_id"] for m in mobs}, {(floor - 1) // 5 + 1})
+                for helper in mobs[1:]:
+                    self.assertLess(helper["max_hp"], mobs[0]["max_hp"])
+                    self.assertLess(helper["attack"], mobs[0]["attack"])
+                delays = sorted(m["ai_first_delay_ms"] for m in mobs)
+                self.assertGreater(delays[0], 0)
+                for earlier, later in zip(delays, delays[1:]):
+                    self.assertGreaterEqual(later - earlier, 200)
+
+    def test_reinforcements_do_not_multiply_team_health(self):
+        def total_hp(floor):
+            return sum(self.monsters[m["id"]]["max_hp"] for m in self.groups[floor])
+
+        for floor in range(2, 101):
+            if len(self.groups[floor]) > len(self.groups[floor - 1]):
+                self.assertLessEqual(total_hp(floor), total_hp(floor - 1) * 1.15, f"floor {floor}")
+
+    def test_every_fifth_floor_has_a_guardable_leader(self):
+        # 服务端只为这五档重击提供举刀预警和格挡反击。
+        heavy_strikes = {3, 23, 43, 63, 83}
+        for floor in range(5, 101, 5):
+            with self.subTest(floor=floor):
+                monster = self.monsters[self.groups[floor][0]["id"]]
+                self.assertTrue(heavy_strikes.intersection(monster["active_skill_ids"]))
+
+    def test_active_skills_are_reachable_by_the_selected_policy(self):
+        for monster in self.monsters.values():
+            with self.subTest(monster=monster["id"]):
+                # 有条件规则时机器人不会再回退到轮转序列。
+                rules = monster["ai_cast_rules"]
+                if rules:
+                    self.assertTrue(any(r["typ"] != "enemy_count" or r["val"] == 1 for r in rules))
+                    used = {rule["id"] for rule in rules}
+                else:
+                    used = set(monster["ai_skill_sequence"])
+                self.assertEqual(used - {monster["basic_skill_id"]}, set(monster["active_skill_ids"]))
 
 
 if __name__ == "__main__":
