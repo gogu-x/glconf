@@ -1,9 +1,0 @@
-C_INT_id	C_STR_name	A_INT_passive_id	C_INT_roll_weight	A_INT_pool
-cs	cs	cs	s	cs
-int	string	int	int	int
-CfgID	Name	PassiveID	RollWeight	Pool
-id	name	passive_id	roll_weight	pool
-
-本表已停用，仅保留表头	停用	战斗被动由 SoulJadeCfg.innate_effect_id 绑定	停用	停用
-""	""	""	""	""
-""	""	""	""	""
