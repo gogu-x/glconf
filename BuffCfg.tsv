@@ -1,22 +1,22 @@
-A_INT_id	A_STR_name	A_INT_attr	A_INT_value_type	A_STR_icon_key
-cs	cs	cs	cs	cs
-int	string	int	int	string
-CfgID	Name	Attr	ValueType	IconKey
-id	name	attr	value_type	icon_key
-				
-属性词条编号，属性编号×100+数值类型	词条名称	属性编号。1 至 4 对应 BattleAttributeDisplayCfg.id，5 吸血，6 对首领增伤，7 冰爆伤害加成，8 天雷伤害加成，9 合道，仅放大同玉其他数值词条	数值类型：1=固定值；2=千分比加成	图标
-				
-				
-101	生命	1	1	health
-102	生命加成	1	2	health
-201	攻击	2	1	attack
-202	攻击加成	2	2	attack
-301	防御	3	1	defense
-302	防御加成	3	2	defense
-401	速度	4	1	speed
-402	速度加成	4	2	speed
-502	吸血	5	2	health
-602	对首领增伤	6	2	attack
-702	冰爆伤害加成	7	2	attack
-802	天雷伤害加成	8	2	attack
-902	合道	9	2	speed
+A_INT_id	A_STR_name	A_INT_attr	A_INT_value_type	A_STR_icon_key	S_INT_target_buff_id
+cs	cs	cs	cs	cs	s
+int	string	int	int	string	int
+CfgID	Name	Attr	ValueType	IconKey	TargetBuffID
+id	name	attr	value_type	icon_key	target_buff_id
+					
+属性词条编号，属性编号×100+数值类型	词条名称	属性编号。1 至 4 对应 BattleAttributeDisplayCfg.id，5 吸血，6 对首领增伤，7 冰爆伤害加成，8 天雷伤害加成，9 合道，仅放大同玉其他数值词条	数值类型：1=固定值；2=千分比加成	图标	目标效果Buff编号（0表示非特定效果Buff增伤，>0时对应 BattleBuffCfg.id）
+
+
+101	生命	1	1	health	0
+102	生命加成	1	2	health	0
+201	攻击	2	1	attack	0
+202	攻击加成	2	2	attack	0
+301	防御	3	1	defense	0
+302	防御加成	3	2	defense	0
+401	速度	4	1	speed	0
+402	速度加成	4	2	speed	0
+502	吸血	5	2	health	0
+602	对首领增伤	6	2	attack	0
+702	冰爆伤害加成	7	2	attack	1001
+802	天雷伤害加成	8	2	attack	1002
+902	合道	9	2	speed	0

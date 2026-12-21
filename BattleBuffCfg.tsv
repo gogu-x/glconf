@@ -1,0 +1,11 @@
+A_INT_id	A_STR_name	S_INT_behavior_type	S_INT_report_type	S_INT_duration_ms	S_INT_max_stacks	S_INT_stack_policy	S_INT_dispel_policy	S_STR_param_keys	S_STR_param_notes	S_ARR_params
+cs	cs	s	s	s	s	s	s	s	s	s
+int	string	int	int	int	int	int	int	string	string	int[]
+CfgID	Name	BehaviorType	ReportType	DurationMS	MaxStacks	StackPolicy	DispelPolicy	ParamKeys	ParamNotes	Params
+id	name	behavior_type	report_type	duration_ms	max_stacks	stack_policy	dispel_policy	param_keys	param_notes	params
+
+效果Buff编号（与对应被动技能编号一致）	Buff名称	Buff行为类型（1积攒触发型）	可选战报展示类型（0默认普通伤害，4冰爆，5天雷）	持续毫秒（0表示常驻）	最大层数或积攒触发阈值	叠加策略（1满层消耗触发，2叠层刷新，3独立来源）	驱散策略（0不可驱散，1可驱散增益，2可净化控制）	专属参数名称，逗号分隔	专属参数含义	专属参数值
+
+
+1001	冰爆	1	4	0	2	1	0	gain	每次命中积攒层数	[1]
+1002	天雷	1	5	0	3	1	0	gain	每次命中积攒层数	[1]
