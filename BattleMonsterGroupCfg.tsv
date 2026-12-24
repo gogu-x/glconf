@@ -107,3 +107,11 @@ id	members	battle_scene
 98	"[{""typ"":""battle_monster"",""id"":98,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1098,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2098,""val"":3,""pro"":0}]"	FrostBattlefield
 99	"[{""typ"":""battle_monster"",""id"":99,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1099,""val"":2,""pro"":0}]"	SwordTerrace
 100	"[{""typ"":""battle_monster"",""id"":100,""val"":1,""pro"":0}]"	DesertGrotto
+101	"[{""typ"":""battle_monster"",""id"":101,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1101,""val"":2,""pro"":0}]"	MoltenForge
+102	"[{""typ"":""battle_monster"",""id"":102,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1102,""val"":2,""pro"":0}]"	DesertBattlefield
+103	"[{""typ"":""battle_monster"",""id"":103,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1103,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2103,""val"":3,""pro"":0}]"	AbyssAltar
+104	"[{""typ"":""battle_monster"",""id"":104,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1104,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2104,""val"":3,""pro"":0}]"	FrostBattlefield
+105	"[{""typ"":""battle_monster"",""id"":105,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1105,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2105,""val"":3,""pro"":0}]"	FallenRelic
+106	"[{""typ"":""battle_monster"",""id"":106,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1106,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2106,""val"":3,""pro"":0}]"	MoltenForge
+107	"[{""typ"":""battle_monster"",""id"":107,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1107,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2107,""val"":3,""pro"":0}]"	FrostBattlefield
+108	"[{""typ"":""battle_monster"",""id"":108,""val"":1,""pro"":0},{""typ"":""battle_monster"",""id"":1108,""val"":2,""pro"":0},{""typ"":""battle_monster"",""id"":2108,""val"":3,""pro"":0}]"	SwordTerrace
