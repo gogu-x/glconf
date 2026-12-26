@@ -1,0 +1,22 @@
+A_INT_id	A_INT_major_tier	A_STR_name	A_INT_min_score	A_INT_next_score	A_STR_color_hex	A_ARR_rewards
+cs	cs	cs	cs	cs	cs	cs
+int	int	string	int	int	string	RewardItem[]
+CfgID	MajorTier	Name	MinScore	NextScore	ColorHex	Rewards
+id	major_tier	name	min_score	next_score	color_hex	rewards
+						RewardItem_P_cspb
+段位编号	大段位编号（1-6）	段位展示名称	达成所需最低积分	晋升下一段位积分（0表示最高段）	主题色值	首达奖励列表（ItemCfg）
+						
+						
+1	1	凡阶 · 一段	0	100	#96B2C8	[{"id":2001,"count":100},{"id":3001,"count":2}]
+2	1	凡阶 · 二段	100	200	#96B2C8	[{"id":2001,"count":150},{"id":3001,"count":3}]
+3	2	黄阶 · 一段	200	300	#78E8C0	[{"id":2001,"count":220},{"id":3002,"count":1}]
+4	2	黄阶 · 二段	300	400	#78E8C0	[{"id":2001,"count":280},{"id":3002,"count":2}]
+5	3	玄阶 · 一段	400	480	#76ECF6	[{"id":2001,"count":350},{"id":3002,"count":2}]
+6	3	玄阶 · 二段	480	540	#76ECF6	[{"id":2001,"count":420},{"id":3002,"count":3}]
+7	3	玄阶 · 三段	540	600	#76ECF6	[{"id":2001,"count":500},{"id":3003,"count":1}]
+8	4	地阶 · 一段	600	700	#C5A3FF	[{"id":2001,"count":650},{"id":3003,"count":1}]
+9	4	地阶 · 二段	700	800	#C5A3FF	[{"id":2001,"count":800},{"id":3003,"count":2}]
+10	4	地阶 · 三段	800	900	#C5A3FF	[{"id":2001,"count":950},{"id":3003,"count":2}]
+11	5	天阶 · 一段	900	1050	#FFE4AC	[{"id":2001,"count":1200},{"id":3003,"count":3}]
+12	5	天阶 · 二段	1050	1200	#FFE4AC	[{"id":2001,"count":1500},{"id":3003,"count":4}]
+13	6	问道 · 宗师	1200	0	#FF9B71	[{"id":2001,"count":2200},{"id":3003,"count":6}]

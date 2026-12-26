@@ -1,0 +1,14 @@
+A_INT_id	A_INT_min_rank	A_INT_max_rank	A_STR_label	A_STR_title_label	A_ARR_rewards
+cs	cs	cs	cs	cs	cs
+int	int	int	string	string	RewardItem[]
+CfgID	MinRank	MaxRank	Label	TitleLabel	Rewards
+id	min_rank	max_rank	label	title_label	rewards
+					RewardItem_P_cspb
+档位编号	名次下限（含）	名次上限（含）	结算档位名称	专属称号说明	赛季结算奖励（按赛区倍率浮动）
+					
+					
+1	1	1	本境 第 1 名（道魁）	限定称号「本境道魁」	[{"id":2001,"count":3000},{"id":3003,"count":6}]
+2	2	3	本境 第 2–3 名	限定称号「登仙尊者」	[{"id":2001,"count":2000},{"id":3003,"count":4}]
+3	4	10	本境 第 4–10 名	限定印记「云梯十杰」	[{"id":2001,"count":1200},{"id":3003,"count":2}]
+4	11	50	本境 第 11–50 名		[{"id":2001,"count":700},{"id":3002,"count":3}]
+5	51	100	本境 第 51–100 名		[{"id":2001,"count":400},{"id":3001,"count":4}]
