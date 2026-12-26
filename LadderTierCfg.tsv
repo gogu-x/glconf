@@ -1,22 +1,22 @@
-A_INT_id	A_INT_major_tier	A_STR_name	A_INT_min_score	A_INT_next_score	A_STR_color_hex	A_ARR_rewards
-cs	cs	cs	cs	cs	cs	cs
-int	int	string	int	int	string	RewardItem[]
-CfgID	MajorTier	Name	MinScore	NextScore	ColorHex	Rewards
-id	major_tier	name	min_score	next_score	color_hex	rewards
-						RewardItem_P_cspb
-段位编号	大段位编号（1-6）	段位展示名称	达成所需最低积分	晋升下一段位积分（0表示最高段）	主题色值	首达奖励列表（ItemCfg）
-						
-						
-1	1	凡阶 · 一段	0	100	#96B2C8	[{"id":2001,"count":100},{"id":3001,"count":2}]
-2	1	凡阶 · 二段	100	200	#96B2C8	[{"id":2001,"count":150},{"id":3001,"count":3}]
-3	2	黄阶 · 一段	200	300	#78E8C0	[{"id":2001,"count":220},{"id":3002,"count":1}]
-4	2	黄阶 · 二段	300	400	#78E8C0	[{"id":2001,"count":280},{"id":3002,"count":2}]
-5	3	玄阶 · 一段	400	480	#76ECF6	[{"id":2001,"count":350},{"id":3002,"count":2}]
-6	3	玄阶 · 二段	480	540	#76ECF6	[{"id":2001,"count":420},{"id":3002,"count":3}]
-7	3	玄阶 · 三段	540	600	#76ECF6	[{"id":2001,"count":500},{"id":3003,"count":1}]
-8	4	地阶 · 一段	600	700	#C5A3FF	[{"id":2001,"count":650},{"id":3003,"count":1}]
-9	4	地阶 · 二段	700	800	#C5A3FF	[{"id":2001,"count":800},{"id":3003,"count":2}]
-10	4	地阶 · 三段	800	900	#C5A3FF	[{"id":2001,"count":950},{"id":3003,"count":2}]
-11	5	天阶 · 一段	900	1050	#FFE4AC	[{"id":2001,"count":1200},{"id":3003,"count":3}]
-12	5	天阶 · 二段	1050	1200	#FFE4AC	[{"id":2001,"count":1500},{"id":3003,"count":4}]
-13	6	问道 · 宗师	1200	0	#FF9B71	[{"id":2001,"count":2200},{"id":3003,"count":6}]
+A_INT_id	A_INT_major_tier	A_STR_name	A_INT_min_score	A_INT_next_score	A_STR_color_hex	A_ARR_rewards	S_ARR_bot_monster_ids
+cs	cs	cs	cs	cs	cs	cs	s
+int	int	string	int	int	string	RewardItem[]	int[]
+CfgID	MajorTier	Name	MinScore	NextScore	ColorHex	Rewards	BotMonsterIDs
+id	major_tier	name	min_score	next_score	color_hex	rewards	bot_monster_ids
+						RewardItem_P_cspb	
+段位编号	大段位编号（1-6）	段位展示名称	达成所需最低积分	晋升下一段位积分（0表示最高段）	主题色值	首达奖励列表（ItemCfg）	该段位补位机器人随机怪物ID池（BattleMonsterCfg）
+							
+							
+1	1	凡阶 · 一段	0	100	#96B2C8	[{"id":2001,"count":100},{"id":3001,"count":2}]	[1,2,3,4,5]
+2	1	凡阶 · 二段	100	200	#96B2C8	[{"id":2001,"count":150},{"id":3001,"count":3}]	[6,7,8,9,10]
+3	2	黄阶 · 一段	200	300	#78E8C0	[{"id":2001,"count":220},{"id":3002,"count":1}]	[11,12,13,14,15]
+4	2	黄阶 · 二段	300	400	#78E8C0	[{"id":2001,"count":280},{"id":3002,"count":2}]	[16,17,18,19,20]
+5	3	玄阶 · 一段	400	480	#76ECF6	[{"id":2001,"count":350},{"id":3002,"count":2}]	[21,22,23,24,25]
+6	3	玄阶 · 二段	480	540	#76ECF6	[{"id":2001,"count":420},{"id":3002,"count":3}]	[26,27,28,29,30]
+7	3	玄阶 · 三段	540	600	#76ECF6	[{"id":2001,"count":500},{"id":3003,"count":1}]	[31,32,33,34,35]
+8	4	地阶 · 一段	600	700	#C5A3FF	[{"id":2001,"count":650},{"id":3003,"count":1}]	[36,37,38,39,40]
+9	4	地阶 · 二段	700	800	#C5A3FF	[{"id":2001,"count":800},{"id":3003,"count":2}]	[41,42,43,44,45]
+10	4	地阶 · 三段	800	900	#C5A3FF	[{"id":2001,"count":950},{"id":3003,"count":2}]	[46,47,48,49,50,51,52,53,54,55]
+11	5	天阶 · 一段	900	1050	#FFE4AC	[{"id":2001,"count":1200},{"id":3003,"count":3}]	[56,57,58,59,60,61,62,63,64,65]
+12	5	天阶 · 二段	1050	1200	#FFE4AC	[{"id":2001,"count":1500},{"id":3003,"count":4}]	[66,67,68,69,70,71,72,73,74,75,76,77,78,79,80]
+13	6	问道 · 宗师	1200	0	#FF9B71	[{"id":2001,"count":2200},{"id":3003,"count":6}]	[81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100]
