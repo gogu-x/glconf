@@ -1,0 +1,14 @@
+A_INT_id	A_LONG_shard_cost	A_INT_attr_permille	A_INT_collect_permille
+cs	cs	cs	cs
+int	long	int	int
+CfgID	ShardCost	AttrPermille	CollectPermille
+id	shard_cost	attr_permille	collect_permille
+			
+灵剑星级	升至下一星级所需剑魄数，满星为0	出战基础属性星级倍率（千分比）	图鉴收集属性星级倍率（千分比）
+			
+			
+1	30	1000	1000
+2	60	1220	1250
+3	90	1440	1500
+4	120	1660	1750
+5	0	1880	2000

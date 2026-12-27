@@ -1,0 +1,17 @@
+A_INT_id	A_STR_style_key	A_STR_name	A_STR_short_name	A_STR_rarity	A_STR_faction	A_STR_description	A_STR_vfx_note	A_STR_obtain_hint	A_BOL_is_default	A_INT_shard_item_id	A_INT_unlock_shards	A_INT_upgrade_item_id	A_LONG_base_hp	A_LONG_base_atk	A_LONG_base_def	A_LONG_base_spd	A_LONG_collect_hp	A_LONG_collect_atk	A_LONG_collect_def	A_LONG_collect_spd	A_STR_passive_name	A_INT_passive_buff_id	A_INT_passive_base_permille	A_INT_passive_star_step
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	string	string	string	string	string	bool	int	int	int	long	long	long	long	long	long	long	long	string	int	int	int
+CfgID	StyleKey	Name	ShortName	Rarity	Faction	Description	VfxNote	ObtainHint	IsDefault	ShardItemID	UnlockShards	UpgradeItemID	BaseHP	BaseAtk	BaseDef	BaseSpd	CollectHP	CollectAtk	CollectDef	CollectSpd	PassiveName	PassiveBuffID	PassiveBasePermille	PassiveStarStep
+id	style_key	name	short_name	rarity	faction	description	vfx_note	obtain_hint	is_default	shard_item_id	unlock_shards	upgrade_item_id	base_hp	base_atk	base_def	base_spd	collect_hp	collect_atk	collect_def	collect_spd	passive_name	passive_buff_id	passive_base_permille	passive_star_step
+																								
+灵剑配置ID	美术样式标识，与BattleView一致	灵剑全称	灵剑简称	品质显示	流派分类	剑身简介	战斗特效说明	获取途径提示	是否新角色默认解锁并出战	对应剑魄道具ID	解封所需剑魄数	温养强化消耗道具ID	基础气血	基础攻击	基础防御	基础速度	图鉴收集气血	图鉴收集攻击	图鉴收集防御	图鉴收集速度	专属剑意名称	剑意千分比BuffID	1星剑意千分比	每升1星剑意千分比增量
+																								
+																								
+1	Qingming	青冥本命仙剑	青冥剑	凡品	仙道	太虚宗门制式本命飞剑，青玉流光温润通灵。	清逸青冥剑芒	创建角色默认赠送	1	6101	0	2002	120	28	12	8	40	8	4	2	青冥剑心	202	40	15
+2	Shuanglei	霜雷寒魄仙剑	霜雷剑	玄品	仙道	以玄冰寒铁夹杂天雷锻就，剑身电纹流转。	霜蓝冰雷剑弧	秘境首通 / 剑魄合成	0	6102	30	2002	165	40	16	14	55	12	6	4	寒魄惊雷	402	50	18
+3	Xuanyuan	纯阳七星仙剑	纯阳剑	灵品	仙道	剑脊刻北斗七星，蕴含炽阳真火，专克妖邪。	炽阳真火飞行/斩击/命中特效	宗门活动 / 坊市兑换	0	6103	50	2002	230	58	22	16	80	18	8	4	七星纯阳	202	60	20
+4	Chisha	赤煞魔剑	赤煞剑	灵品	魔道	魔渊煞气凝炼，黑红符文隐现，杀伐炽烈。	焚天黑红魔焰特效	高阶秘境首领掉落	0	6104	50	2002	210	66	18	18	70	22	6	5	赤煞焚天	202	65	22
+5	Youming	幽冥噬魂魔剑	幽冥剑	圣品	魔道	护手镶嵌噬魂竖瞳魔眼，剑穗随煞气飘舞。	动态眨眼魔眼 + 飘摆符穗 + 紫煞魔雷	限时活动 / 秘境深渊	0	6105	80	2002	310	88	30	22	110	28	10	6	幽冥噬魂	102	75	25
+6	Xueyuan	血渊裂魄魔剑	血渊剑	圣品	魔道	剑刃断为四段悬浮于血雷之中，随心跳呼吸张合。	四段悬浮碎刃开合 + 血核搏动 + 猩红血雷	天梯赛季 / 限时秘宝	0	6106	80	2002	295	96	26	25	105	32	9	7	血渊裂魄	202	80	25
+7	Tiangong	天工量子光刃	天工刃	神品	机关	上古天工坊遗落机括光刃，双翼磁浮，电浆穿梭。	磁悬浮浮游翼张合 + 全息科技环 + 电浆光梭	珍稀机缘 / 顶级活动	0	6107	120	2002	380	118	38	34	140	40	14	10	天工磁轨	402	90	30
+8	Xingshu	星枢电磁脉冲剑	星枢剑	神品	机关	星枢陀螺核心驱动双层3D进动星环，纳米蜂巢充能。	双层3D进动星环 + 流光飘带 + 纳米蜂巢脉冲	赛季巅峰 / 珍稀机缘	0	6108	120	2002	410	122	44	30	150	42	16	9	星枢脉冲	302	95	30
