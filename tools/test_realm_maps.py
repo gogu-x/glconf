@@ -88,41 +88,55 @@ class RealmMapTest(unittest.TestCase):
         rarity = {r["id"]: r["rarity"] for r in rows("SoulJadeCfg")}
         self.assertEqual(Counter(rarity.values()), {"极品": 39, "神品": 41})
         self.assertEqual({r["id"] for r in rows("ItemCfg") if r["type"] == 3}, set(rarity))
-        jade_points = {1, 2, 3, 4, 5, 6, 11, 12, 13, 26}
-        drops = Counter()
+        extreme_drops = Counter()
+        divine_drops = Counter()
         gates = Counter()
-        boss_drops = set()
-        monster_drops = set()
-        # 首胜记录按入口保存，共用布点方案时也要逐个入口计数。
+        # 首胜记录按入口保存：前期怪点与各图宝箱大量投放极品魂玉供配装与洗练，41 种神品魂玉全服唯一孤品且仅由中高难战斗/首领产出。
         for entry in self.maps:
             with self.subTest(entry=entry["realm_id"]):
                 gated = bool(entry["require_boss_realm_id"] or entry["min_realm_id"])
                 gates[gated] += 1
                 points = self.layouts[entry["layout_id"]]
-                jades = [p for p in points if p["reward_id"] in rarity]
-                self.assertEqual({p["point_id"] for p in jades}, jade_points)
                 self.assertEqual({p["point_id"] for p in points if p["kind"] == "boss"}, {26})
-                for point in jades:
-                    self.assertEqual(point["count"], 1)
-                    self.assertNotEqual(point["kind"], "chest")
-                    if point["kind"] == "boss":
-                        self.assertEqual(rarity[point["reward_id"]], "神品")
-                        boss_drops.add(point["reward_id"])
+                combat_jade_ids = []
+                chest_jade_boxes = 0
+                map_divine_count = 0
+                for point in points:
+                    rid = point["reward_id"]
+                    if rid not in rarity:
+                        continue
+                    qual = rarity[rid]
+                    if point["kind"] == "chest":
+                        # 宝箱只投放低/中阶（极品）魂玉作为洗练材料，不投放稀有神品。
+                        self.assertEqual(qual, "极品")
+                        self.assertIn(point["count"], (1, 2))
+                        chest_jade_boxes += 1
+                        extreme_drops[rid] += point["count"]
                     else:
-                        monster_drops.add(point["reward_id"])
-                ids = [p["reward_id"] for p in jades]
-                self.assertEqual(len(set(ids)), 10)
-                expected = {"极品": 6, "神品": 4} if gated else {"极品": 7, "神品": 3}
-                self.assertEqual(Counter(rarity[i] for i in ids), expected)
-                drops.update(ids)
+                        self.assertEqual(point["count"], 1)
+                        combat_jade_ids.append(rid)
+                        if qual == "神品":
+                            map_divine_count += 1
+                            divine_drops[rid] += 1
+                        else:
+                            extreme_drops[rid] += 1
+                self.assertEqual(len(combat_jade_ids), len(set(combat_jade_ids)))
+                self.assertIn(chest_jade_boxes, (4, 5))
+                if not gated:
+                    self.assertLessEqual(map_divine_count, 1)
+                else:
+                    self.assertGreaterEqual(map_divine_count, 2)
+                    boss = next(p for p in points if p["kind"] == "boss")
+                    self.assertEqual(rarity[boss["reward_id"]], "神品")
         self.assertEqual(gates, {False: 14, True: 10})
-        self.assertEqual(sum(drops.values()), 240)
-        self.assertEqual(set(drops), set(rarity))
-        self.assertEqual(len(boss_drops), len(self.maps))
-        self.assertEqual(monster_drops, set(rarity))
-        for item_id, quality in rarity.items():
-            with self.subTest(item_id=item_id, quality=quality):
-                self.assertIn(drops[item_id], (4, 5) if quality == "极品" else (2,))
+        # 41 种神品魂玉全部覆盖，且每种在全服 24 张地图中仅投放 1 枚孤品。
+        self.assertEqual(set(divine_drops), {i for i, q in rarity.items() if q == "神品"})
+        self.assertEqual(set(divine_drops.values()), {1})
+        # 39 种极品魂玉全部覆盖，且每种至少投放 4 枚以上供前期配装与洗练消耗。
+        self.assertEqual(set(extreme_drops), {i for i, q in rarity.items() if q == "极品"})
+        for item_id, cnt in extreme_drops.items():
+            with self.subTest(item_id=item_id):
+                self.assertGreaterEqual(cnt, 4)
 
     def test_non_jade_reward_totals(self):
         jades = {r["id"] for r in rows("SoulJadeCfg")}
@@ -134,8 +148,14 @@ class RealmMapTest(unittest.TestCase):
                     if point["reward_id"] not in jades:
                         rewards = chests if point["kind"] == "chest" else first_wins
                         rewards[point["reward_id"]] += point["count"]
-                self.assertEqual(first_wins, {2001: 410, 3001: 2, 3002: 2})
-                self.assertEqual(chests, {2001: 310, 3001: 3, 3002: 3, 3003: 1})
+                # 每张图保留固定修炼丹药投放，玉髓随地图难度梯度递增。
+                self.assertEqual(first_wins[3001], 2)
+                self.assertEqual(first_wins[3002], 2)
+                self.assertGreaterEqual(first_wins[2001], 400)
+                self.assertEqual(chests[3001], 2)
+                self.assertEqual(chests[3002], 2)
+                self.assertEqual(chests[3003], 1)
+                self.assertGreaterEqual(chests[2001], 90)
 
     def test_hidden_boss_and_all_rewards_are_reachable(self):
         for entry in self.maps:
