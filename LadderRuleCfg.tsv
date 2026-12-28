@@ -1,0 +1,10 @@
+A_INT_id	A_STR_season_name	A_INT_season_days	A_INT_initial_score	A_INT_elo_k	A_INT_win_streak_min	A_INT_win_streak_bonus	A_INT_win_streak_max_bonus	A_INT_cross_sub_realm_bonus	A_INT_tier_protect_games	A_INT_breakthrough_inherit_pct	A_INT_season_reset_keep_pct	A_INT_exact_match_sec	A_INT_bracket_expand_sec	A_INT_match_timeout_sec	A_INT_exact_score_gap	A_INT_expand_score_gap	A_INT_rank_top_limit	A_INT_history_limit	A_INT_reconnect_sec	A_INT_unlock_realm_id	A_INT_bot_fill_sec
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	s
+int	string	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int	int
+CfgID	SeasonName	SeasonDays	InitialScore	EloK	WinStreakMin	WinStreakBonus	WinStreakMaxBonus	CrossSubRealmBonus	TierProtectGames	BreakthroughInheritPct	SeasonResetKeepPct	ExactMatchSec	BracketExpandSec	MatchTimeoutSec	ExactScoreGap	ExpandScoreGap	RankTopLimit	HistoryLimit	ReconnectSec	UnlockRealmID	BotFillSec
+id	season_name	season_days	initial_score	elo_k	win_streak_min	win_streak_bonus	win_streak_max_bonus	cross_sub_realm_bonus	tier_protect_games	breakthrough_inherit_pct	season_reset_keep_pct	exact_match_sec	bracket_expand_sec	match_timeout_sec	exact_score_gap	expand_score_gap	rank_top_limit	history_limit	reconnect_sec	unlock_realm_id	bot_fill_sec
+																					
+规则编号	默认赛季名称	单赛季天数	初始积分	ELO基准K值	触发连胜加分的最小连胜场次	连胜起算单次额外加分	连胜额外加分上限	同大境越阶胜出额外加分	晋升大段位后的掉段保护场次	赛季内突破大境界时积分继承百分比	新赛季软重置保留超出基础分百分比	精准同小境匹配秒数	扩圈至同大境匹配秒数	匹配超时提示秒数	精准匹配积分差阈值	扩圈匹配积分差阈值	单榜展示人数上限	交锋录保留场次上限	战斗掉线重连宽限秒数	解锁天梯赛所需最低境界编号	匹配等待超过该秒数后从怪物表补充机器人（0表示不补机器人）
+																					
+																					
+1	问道青云	28	0	24	3	4	8	5	2	85	40	15	35	60	150	350	100	20	30	1	25

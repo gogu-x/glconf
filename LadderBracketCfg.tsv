@@ -1,0 +1,16 @@
+A_INT_id	A_STR_key	A_STR_name	A_STR_short_name	A_INT_min_realm_id	A_INT_max_realm_id	A_STR_champion_title	A_INT_reward_scale_pct	A_INT_sort
+cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	string	string	string	int	int	string	int	int
+CfgID	Key	Name	ShortName	MinRealmID	MaxRealmID	ChampionTitle	RewardScalePct	Sort
+id	key	name	short_name	min_realm_id	max_realm_id	champion_title	reward_scale_pct	sort
+								
+赛区编号	赛区标识	榜单全称	页签简称	包含最低境界ID	包含最高境界ID	赛季第一名称号	结算奖励倍率百分比	排序
+								
+								
+1	lianqi	炼气榜	炼气	1	4	炼气道魁	100	1
+2	zhuji	筑基榜	筑基	5	7	筑基道魁	115	2
+3	jindan	金丹榜	金丹	8	10	金丹道魁	130	3
+4	yuanying	元婴榜	元婴	11	13	元婴道魁	150	4
+5	huashen	化神榜	化神	14	16	化神道魁	175	5
+6	heti	合体榜	合体	17	18	合体道魁	200	6
+7	dacheng	渡劫大乘榜	渡劫大乘	19	20	问鼎仙尊	220	7

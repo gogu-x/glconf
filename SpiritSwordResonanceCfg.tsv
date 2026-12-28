@@ -1,0 +1,13 @@
+A_INT_id	A_INT_required_count	A_STR_name	A_STR_description	C_ARR_modifier
+cs	cs	cs	cs	cs
+int	int	string	string	TypIDVal[]
+CfgID	RequiredCount	Name	Description	Modifier
+id	required_count	name	description	modifier
+				TypIDVal_P_cspb
+共鸣阶位ID	需要已解锁灵剑数量	共鸣称号	效果说明	属性词条列表 (Typ=buff; Id=BuffCfg.id; Val=千分比)
+				
+				
+1	2	双剑合璧	全角色攻击 +3%	"[{""typ"":""buff"",""id"":202,""val"":30,""pro"":0}]"
+2	4	四象剑阵	全角色气血 +5%、攻击 +4%	"[{""typ"":""buff"",""id"":102,""val"":50,""pro"":0},{""typ"":""buff"",""id"":202,""val"":40,""pro"":0}]"
+3	6	六合御剑	全角色全属性 +6%	"[{""typ"":""buff"",""id"":102,""val"":60,""pro"":0},{""typ"":""buff"",""id"":202,""val"":60,""pro"":0},{""typ"":""buff"",""id"":302,""val"":60,""pro"":0},{""typ"":""buff"",""id"":402,""val"":60,""pro"":0}]"
+4	8	万剑归宗	全角色全属性 +10%	"[{""typ"":""buff"",""id"":102,""val"":100,""pro"":0},{""typ"":""buff"",""id"":202,""val"":100,""pro"":0},{""typ"":""buff"",""id"":302,""val"":100,""pro"":0},{""typ"":""buff"",""id"":402,""val"":100,""pro"":0}]"
