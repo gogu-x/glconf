@@ -246,3 +246,4 @@ id	group_id	condition_type	value	ref_id	compare	negate	scope
 2113002	1	53	0	2	0	0	0
 2114001	1	56	0	2	0	1	0
 2114002	1	64	300	0	0	0	0
+310001	1	53	0	1	0	0	0

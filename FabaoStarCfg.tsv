@@ -1,0 +1,14 @@
+A_INT_id	A_LONG_shard_cost	A_INT_attr_permille	A_INT_collect_permille
+cs	cs	cs	cs
+int	long	int	int
+CfgID	ShardCost	AttrPermille	CollectPermille
+id	shard_cost	attr_permille	collect_permille
+			
+法宝星等	升至下一星所需宝魄数，满星为0	基础属性星等倍率（千分比）	图鉴收集属性星等倍率（千分比）
+			
+			
+1	30	1000	1000
+2	60	1250	1250
+3	90	1500	1500
+4	120	1800	1800
+5	0	2150	2150
