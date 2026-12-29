@@ -1,29 +1,29 @@
-A_INT_id	A_STR_name	A_INT_next_id	A_LNG_required	A_INT_per_minute	C_INT_battle_portrait_size	C_INT_party_portrait_size
-cs	cs	cs	cs	cs	c	c
-int	string	int	long	int	int	int
-CfgID	Name	NextID	Required	PerMinute	BattlePortraitSize	PartyPortraitSize
-id	name	next_id	required	per_minute	battle_portrait_size	party_portrait_size
-				
-境界编号	境界名	下一境界	突破所需修为	每分钟修为	单人角色头像直径（设计单位）	同阵营多人角色头像直径（设计单位）
-				
-				
-1	炼气初期	2	600	10	100	100
-2	炼气中期	3	2400	12	104	102
-3	炼气后期	4	5400	14	109	103
-4	炼气圆满	5	9600	16	113	105
-5	筑基初期	6	15000	18	118	106
-6	筑基中期	7	21600	20	122	108
-7	筑基后期	8	29400	22	127	109
-8	金丹初期	9	38400	24	131	111
-9	金丹中期	10	48600	26	136	113
-10	金丹后期	11	60000	28	140	114
-11	元婴初期	12	72600	30	145	116
-12	元婴中期	13	86400	32	149	117
-13	元婴后期	14	101400	34	154	119
-14	化神初期	15	117600	36	158	121
-15	化神中期	16	135000	38	163	122
-16	化神后期	17	153600	40	167	124
-17	合体初期	18	173400	42	172	125
-18	合体后期	19	194400	44	176	127
-19	渡劫期	20	216600	46	181	128
-20	大乘期	0	0	0	185	130
+A_INT_id	A_STR_name	A_INT_next_id	A_LNG_required	A_INT_per_minute	C_INT_battle_portrait_size	C_INT_party_portrait_size	A_INT_talent_points
+cs	cs	cs	cs	cs	c	c	cs
+int	string	int	long	int	int	int	int
+CfgID	Name	NextID	Required	PerMinute	BattlePortraitSize	PartyPortraitSize	TalentPoints
+id	name	next_id	required	per_minute	battle_portrait_size	party_portrait_size	talent_points
+					
+境界编号	境界名	下一境界	突破所需修为	每分钟修为	单人角色头像直径（设计单位）	同阵营多人角色头像直径（设计单位）	当前境界可获得的天赋总点数
+					
+					
+1	炼气初期	2	600	10	100	100	6
+2	炼气中期	3	2400	12	104	102	9
+3	炼气后期	4	5400	14	109	103	12
+4	炼气圆满	5	9600	16	113	105	15
+5	筑基初期	6	15000	18	118	106	20
+6	筑基中期	7	21600	20	122	108	24
+7	筑基后期	8	29400	22	127	109	28
+8	金丹初期	9	38400	24	131	111	34
+9	金丹中期	10	48600	26	136	113	39
+10	金丹后期	11	60000	28	140	114	44
+11	元婴初期	12	72600	30	145	116	50
+12	元婴中期	13	86400	32	149	117	55
+13	元婴后期	14	101400	34	154	119	60
+14	化神初期	15	117600	36	158	121	66
+15	化神中期	16	135000	38	163	122	71
+16	化神后期	17	153600	40	167	124	76
+17	合体初期	18	173400	42	172	125	82
+18	合体后期	19	194400	44	176	127	86
+19	渡劫期	20	216600	46	181	128	91
+20	大乘期	0	0	0	185	130	96

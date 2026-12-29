@@ -85,9 +85,9 @@ class RealmMapTest(unittest.TestCase):
                         self.assertLessEqual(count, 10_000)  # Game 的 assets.MaxRewardInstances
 
     def test_soul_jade_first_win_distribution(self):
-        rarity = {r["id"]: r["rarity"] for r in rows("SoulJadeCfg")}
+        rarity = {r["id"]: r["rarity"] for r in rows("ItemCfg") if r["type"] == 3}
         self.assertEqual(Counter(rarity.values()), {"极品": 39, "神品": 41})
-        self.assertEqual({r["id"] for r in rows("ItemCfg") if r["type"] == 3}, set(rarity))
+        self.assertEqual({r["id"] for r in rows("SoulJadeCfg")}, set(rarity))
         extreme_drops = Counter()
         divine_drops = Counter()
         gates = Counter()

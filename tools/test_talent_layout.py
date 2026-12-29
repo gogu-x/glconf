@@ -11,9 +11,9 @@ class TalentLayoutTest(unittest.TestCase):
         self.assertTrue(nodes)
         for branch in {n["branch_id"] for n in nodes}:
             group = [n for n in nodes if n["branch_id"] == branch]
-            roots = [n["id"] for n in group if n["is_root"]]
+            roots = [n["id"] for n in group if n["parent_id"] < 0]
             self.assertEqual(len(roots), 1)
-            remaining = [n for n in group if not n["is_root"]]
+            remaining = [n for n in group if n["parent_id"] >= 0]
             parents = set(roots)
             columns = {}
             while remaining:
