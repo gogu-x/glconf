@@ -80,6 +80,10 @@ class RealmMapTest(unittest.TestCase):
                     self.assertIn(p["kind"], {"monster", "boss"})
                     members = groups[p["monster_group_id"]]
                     self.assertEqual(sum(m["val"] == 1 for m in members), 1)
+                    if p["kind"] == "monster":
+                        self.assertEqual(len(members), 1, f"普通秘境点必须为单怪: layout={layout} point={p['point_id']}")
+                    else:
+                        self.assertIn(len(members), (2, 3), f"首领点应为 2~3 只多人怪: layout={layout} point={p['point_id']}")
                     for member in members:
                         self.assertEqual(member["typ"], "battle_monster")
                         self.assertIn(member["id"], monsters)
@@ -148,7 +152,10 @@ class RealmMapTest(unittest.TestCase):
                     self.assertGreaterEqual(map_divine_count, 2)
                     boss = next(p for p in points if p["kind"] == "boss")
                     self.assertEqual(rarity[boss["reward_id"]], "神品")
-        self.assertEqual(gates, {False: 14, True: 10})
+        self.assertEqual(gates, {False: 5, True: 19})
+        # 默认开放的 5 个新手入口必须全部位于右下角灵竹林。
+        starter_realms = {m["realm_id"] for m in self.maps if not (m["min_realm_id"] or m["require_boss_realm_id"])}
+        self.assertEqual(starter_realms, {"bamboo", "well", "grove", "riverwell", "south"})
         # 41 种神品魂玉全部覆盖，且每种在全服 24 张地图中仅投放 1 枚孤品。
         self.assertEqual(set(divine_drops), {i for i, q in rarity.items() if q == "神品"})
         self.assertEqual(set(divine_drops.values()), {1})
@@ -160,22 +167,48 @@ class RealmMapTest(unittest.TestCase):
 
     def test_non_jade_reward_totals(self):
         jades = {r["id"] for r in rows("SoulJadeCfg")}
+        equips = {r["id"] for r in rows("BattleEquipCfg")}
+        swords = {r["shard_item_id"] for r in rows("SpiritSwordCfg")}
+        fabaos = {r["shard_item_id"] for r in rows("FabaoCfg")}
+        herbs = {r["material_item_id"] for r in rows("AlchemyPillCfg")}
+        pills = {3001, 3002, 3003, 3101, 3102}
+
+        seen_equips, seen_swords, seen_fabaos, seen_herbs = set(), set(), set(), set()
         for entry in self.maps:
             with self.subTest(entry=entry["realm_id"]):
                 first_wins = Counter()
                 chests = Counter()
+                map_equips = 0
+                map_herbs = 0
                 for point in self.layouts[entry["layout_id"]]:
-                    if point["reward_id"] not in jades:
-                        rewards = chests if point["kind"] == "chest" else first_wins
-                        rewards[point["reward_id"]] += point["count"]
-                # 每张图保留固定修炼丹药投放，玉髓随地图难度梯度递增。
-                self.assertEqual(first_wins[3001], 2)
-                self.assertEqual(first_wins[3002], 2)
-                self.assertGreaterEqual(first_wins[2001], 400)
-                self.assertEqual(chests[3001], 2)
-                self.assertEqual(chests[3002], 2)
-                self.assertEqual(chests[3003], 1)
-                self.assertGreaterEqual(chests[2001], 90)
+                    rid = point["reward_id"]
+                    if rid in jades:
+                        continue
+                    rewards = chests if point["kind"] == "chest" else first_wins
+                    rewards[rid] += point["count"]
+                    if rid in equips:
+                        seen_equips.add(rid)
+                        map_equips += 1
+                    if rid in swords:
+                        seen_swords.add(rid)
+                    if rid in fabaos:
+                        seen_fabaos.add(rid)
+                    if rid in herbs:
+                        seen_herbs.add(rid)
+                        map_herbs += 1
+                # 每张图均应产出玉髓、淬剑石、玄灵砂、修为丹、装备及炼丹草药，支撑全系统养成闭环。
+                self.assertGreaterEqual(first_wins[2001], 210)
+                self.assertGreaterEqual(chests[2001], 120)
+                self.assertGreaterEqual(first_wins[2002] + chests[2002], 150)
+                self.assertGreaterEqual(first_wins[2003] + chests[2003], 150)
+                self.assertGreaterEqual(sum(first_wins[p] + chests[p] for p in pills), 6)
+                self.assertGreaterEqual(map_equips, 4)
+                self.assertGreaterEqual(map_herbs, 2)
+        # 全服 24 张秘境完整覆盖全部装备、剑魄、宝魄与炼丹草药。
+        self.assertEqual(seen_equips, equips)
+        self.assertEqual(seen_swords, swords)
+        self.assertEqual(seen_fabaos, fabaos)
+        self.assertEqual(seen_herbs, herbs)
 
     def test_hidden_boss_and_all_rewards_are_reachable(self):
         for entry in self.maps:

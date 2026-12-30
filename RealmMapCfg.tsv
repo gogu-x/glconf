@@ -7,22 +7,22 @@ id	realm_id	layout_id	center_x	center_y	initial_radius	reveal_radius	chest_radiu
 配置编号	秘境入口，对应世界地图节点	秘境布点方案	起始横坐标	起始纵坐标	初始视野半径	战胜后揭示怪物半径	战胜后发现宝箱半径	解锁需击败的前置入口首领，空为无需前置	最低修为境界编号，0 为不限
 
 
-1	qingyun	2	512	510	186	191	132		0
+1	qingyun	2	512	510	186	191	132		5
 2	cloud	4	512	510	186	191	132		11
 3	ice	3	512	510	186	191	132		14
 4	sword	5	512	510	186	191	132		17
 5	autumn	6	512	510	186	191	132	bamboo	8
 6	bamboo	1	512	510	186	191	132		0
-7	east	7	512	510	186	191	132		0
+7	east	7	512	510	186	191	132		3
 8	well	8	512	510	186	191	132		0
-9	sea_cliff	9	512	510	186	191	132		0
-10	lake	10	512	510	186	191	132		0
-11	cliff	11	512	510	186	191	132		0
-12	shore	12	512	510	186	191	132		0
+9	sea_cliff	9	512	510	186	191	132		3
+10	lake	10	512	510	186	191	132		3
+11	cliff	11	512	510	186	191	132		5
+12	shore	12	512	510	186	191	132		3
 13	grove	13	512	510	186	191	132		0
-14	island	14	512	510	186	191	132		0
+14	island	14	512	510	186	191	132		3
 15	west_river	15	512	510	186	191	132	bamboo	8
-16	ridge	16	512	510	186	191	132		0
+16	ridge	16	512	510	186	191	132		5
 17	maple	17	512	510	186	191	132	bamboo	8
 18	southwest	18	512	510	186	191	132	bamboo	8
 19	riverwell	19	512	510	186	191	132		0
@@ -30,4 +30,4 @@ id	realm_id	layout_id	center_x	center_y	initial_radius	reveal_radius	chest_radiu
 21	snowgate	21	512	510	186	191	132		14
 22	northwell	22	512	510	186	191	132		11
 23	goldcave	23	512	510	186	191	132		17
-24	central	24	512	510	186	191	132		0
+24	central	24	512	510	186	191	132		5
