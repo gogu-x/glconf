@@ -39,6 +39,26 @@ class RealmMapTest(unittest.TestCase):
                     entry = entries[required]
                     self.assertTrue(any(p["kind"] == "boss" for p in self.layouts[entry["layout_id"]]))
 
+    def test_gated_realms_match_monster_realm_floor(self):
+        groups = {r["id"]: r["members"] for r in rows("BattleMonsterGroupCfg")}
+        monsters = {r["id"]: r for r in rows("BattleMonsterCfg")}
+        for entry in self.maps:
+            gated = bool(entry["require_boss_realm_id"] or entry["min_realm_id"])
+            if not gated:
+                continue
+            mob_realms = [
+                monsters[m["id"]]["cultivation_realm_id"]
+                for p in self.layouts[entry["layout_id"]]
+                if p["kind"] != "chest"
+                for m in groups[p["monster_group_id"]]
+            ]
+            with self.subTest(entry=entry["realm_id"]):
+                self.assertGreaterEqual(
+                    entry["min_realm_id"],
+                    min(mob_realms) - 1,
+                    f"{entry['realm_id']} 门槛境界 {entry['min_realm_id']} 远低于图内最低怪物境界 {min(mob_realms)}",
+                )
+
     def test_point_references(self):
         groups = {r["id"]: r["members"] for r in rows("BattleMonsterGroupCfg")}
         monsters = {r["id"] for r in rows("BattleMonsterCfg")}

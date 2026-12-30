@@ -9,3 +9,5 @@ id	name	title	figure	scene	portrait	avatar	lobby_figure	lobby_avatar
 								
 0	清风道人	剑修 · 御剑乘风	hero-character	scene-sage	portrait-sage	avatar	lobby-hero-seated	lobby-avatar-male
 1	云梦仙子	灵修 · 月华灵韵	hero-character-female	scene-fairy	portrait-fairy	avatar-female	lobby-hero-female	lobby-avatar-female
+2	墨渊魔尊	魔修 · 焚煞破苍	hero-character-demon	scene-sage	portrait-demon	avatar-demon	lobby-hero-demon	lobby-avatar-demon
+3	玄霜剑姬	寒修 · 霜华绝尘	hero-character-frost	scene-fairy	portrait-frost	avatar-frost	lobby-hero-frost	lobby-avatar-frost

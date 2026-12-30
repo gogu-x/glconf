@@ -73,6 +73,27 @@ class TowerMonsterGroupTest(unittest.TestCase):
                     used = set(monster["ai_skill_sequence"])
                 self.assertEqual(used - {monster["basic_skill_id"]}, set(monster["active_skill_ids"]))
 
+    def test_monster_offense_and_defense_avoid_subtractive_cliffs(self):
+        # 减法公式 max(1, attack - defense) 下，开局怪必须能稳定破开新手防御（默认剑+法宝+凡品装约 103 防），
+        # 且全部怪物的防攻比需保持在合理区间，避免高阶怪防御贴近攻击导致同境/轻养角色打成 1 点保底伤害。
+        self.assertGreaterEqual(self.monsters[1]["attack"], 150)
+        for monster in self.monsters.values():
+            with self.subTest(monster=monster["id"]):
+                self.assertGreater(monster["attack"], 0)
+                self.assertLessEqual(
+                    monster["defense"] / monster["attack"],
+                    0.45,
+                    f"monster {monster['id']} defense/attack ratio too high: {monster['defense']}/{monster['attack']}",
+                )
+        # 秘境新外观克隆（4001+）和天梯新外观克隆（3101..3139）需与原表数值严格一致。
+        for mid, monster in self.monsters.items():
+            base_id = mid - 4000 if mid >= 4001 else (mid - 100 if 3101 <= mid <= 3139 else None)
+            if base_id is None:
+                continue
+            base = self.monsters[base_id]
+            for field in ("max_hp", "attack", "defense", "speed"):
+                self.assertEqual(monster[field], base[field], f"clone {mid} mismatch base {base_id} on {field}")
+
 
 if __name__ == "__main__":
     unittest.main()
