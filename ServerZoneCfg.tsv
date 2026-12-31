@@ -1,0 +1,13 @@
+A_INT_id	A_INT_zone_id	A_INT_logical_server_id
+s	s	s
+int	int	int
+CfgID	ZoneID	LogicalServerID
+id	zone_id	logical_server_id
+		
+区服编号	所属跨服战区编号	合服后逻辑区服编号
+		
+		
+1	1	1
+2	1	2
+3	2	3
+4	2	4

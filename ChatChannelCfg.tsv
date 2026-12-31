@@ -1,0 +1,15 @@
+A_INT_id	A_INT_channel	A_STR_name	A_INT_enabled	A_INT_min_level	A_INT_min_realm_id	A_INT_cooldown_sec	A_INT_max_runes	A_INT_history_limit	A_INT_cost_item_id	A_INT_cost_item_count
+cs	cs	cs	cs	cs	cs	cs	cs	cs	cs	cs
+int	int	string	int	int	int	int	int	int	int	int
+CfgID	Channel	Name	Enabled	MinLevel	MinRealmID	CooldownSec	MaxRunes	HistoryLimit	CostItemID	CostItemCount
+id	channel	name	enabled	min_level	min_realm_id	cooldown_sec	max_runes	history_limit	cost_item_id	cost_item_count
+										
+配置编号	频道枚举(1世界2跨服3全服4宗门5私信6系统)	频道名称	是否开启(1开启0关闭)	最低发言等级	最低发言境界编号	发言冷却秒数	单条最大字符数	内存历史缓存条数	发言消耗资源ID(0不消耗)	发言消耗资源数量
+										
+										
+1	1	世界	1	0	0	3	120	100	0	0
+2	2	跨服	1	1	0	5	120	100	0	0
+3	3	全服	1	1	0	10	120	100	0	0
+4	4	宗门	1	1	0	1	150	200	0	0
+5	5	私信	1	1	0	1	200	100	0	0
+6	6	系统	1	0	0	0	300	50	0	0
