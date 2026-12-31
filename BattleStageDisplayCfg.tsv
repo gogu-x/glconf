@@ -7,10 +7,16 @@ id	scene
 编号	竖屏背景
 	
 	
-0	SwordTerrace
-1	AbyssAltar
-2	FallenRelic
-3	MoltenForge
-4	DesertGrotto
-5	DesertBattlefield
-6	FrostBattlefield
+0	MoonlitCloudSky
+1	NetherLanternAbyss
+2	DragonBoneAbyss
+3	VolcanicAshSky
+4	CliffGrottoCanyon
+5	DesertWindRuins
+6	FrostAuroraSky
+7	ThunderVortexSky
+8	SwordChasmAbyss
+9	BloodMoonSea
+10	KunlunSkyFalls
+11	DawnCloudPeaks
+12	BambooMapleValley
