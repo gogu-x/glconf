@@ -7,7 +7,7 @@ id	type	name	icon_key	description	rarity	initial_count
 资源编号，全局唯一且大于零	资源类型：1=普通资源，按数量保存；2=装备，按实例保存；3=魂玉，按实例保存	资源名称	图标	资源说明	道具品质显示	新玩家初始数量，不发放填0
 						
 						
-2001	1	玉髓	IconEssence	魂玉升级消耗的材料	仙玉	300
+2001	1	玉髓	IconEssence	魂玉升级消耗的材料	仙玉	0
 2002	1	淬剑石	item_sword_stone	用于温养强化灵剑等级的灵矿材料	神品	200
 3001	1	聚灵丹	cultivation_pill_1	服用后获得修为	灵品	5
 3002	1	凝元丹	cultivation_pill_2	服用后获得修为	极品	2
