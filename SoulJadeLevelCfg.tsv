@@ -1,29 +1,29 @@
-A_INT_id	A_LONG_upgrade_cost	A_LONG_refine_cost	A_INT_affix_count	A_INT_upgrade_permille	A_INT_new_affix_permille	S_INT_refine_min_permille	S_INT_refine_max_permille	A_ARR_allowed_attributes
-cs	cs	cs	cs	cs	cs	s	s	cs
-int	long	long	int	int	int	int	int	int[]
-CfgID	UpgradeCost	RefineCost	AffixCount	UpgradePermille	NewAffixPermille	RefineMinPermille	RefineMaxPermille	AllowedAttributes
-id	upgrade_cost	refine_cost	affix_count	upgrade_permille	new_affix_permille	refine_min_permille	refine_max_permille	allowed_attributes
-								
-魂玉等级	当前等级升至下个配置等级的玉髓费用，最高等级为0	停用，填 0。洗练消耗一枚材料魂玉	本等级词条数量上限，洗练可新增词条	停用，填 0。升级仅增强本玉的固定战斗特效，不改变数值词条	停用，填 0。升级不新增词条	洗练随机数值下限，含边界，合道按 10 倍计算	洗练随机数值上限，含边界，合道按 10 倍计算	本等级可洗练的千分比属性 BuffCfg.id，同一枚魂玉不重复
-								
-								
-1	20	0	1	0	0	10	18	[202,302,502,602,702,802,402,902]
-2	40	0	1	0	0	12	20	[202,302,502,602,702,802,402,902]
-3	60	0	1	0	0	14	22	[202,302,502,602,702,802,402,902]
-4	80	0	1	0	0	16	24	[202,302,502,602,702,802,402,902]
-5	100	0	2	0	0	18	26	[202,302,502,602,702,802,402,902]
-6	120	0	2	0	0	20	28	[202,302,502,602,702,802,402,902]
-7	140	0	2	0	0	22	30	[202,302,502,602,702,802,402,902]
-8	160	0	2	0	0	24	32	[202,302,502,602,702,802,402,902]
-9	180	0	2	0	0	26	34	[202,302,502,602,702,802,402,902]
-10	200	0	3	0	0	28	36	[202,302,502,602,702,802,402,902]
-11	220	0	3	0	0	30	38	[202,302,502,602,702,802,402,902]
-12	240	0	3	0	0	32	40	[202,302,502,602,702,802,402,902]
-13	260	0	3	0	0	34	42	[202,302,502,602,702,802,402,902]
-14	280	0	3	0	0	36	44	[202,302,502,602,702,802,402,902]
-15	300	0	4	0	0	38	46	[202,302,502,602,702,802,402,902]
-16	320	0	4	0	0	40	48	[202,302,502,602,702,802,402,902]
-17	340	0	4	0	0	42	50	[202,302,502,602,702,802,402,902]
-18	360	0	4	0	0	44	52	[202,302,502,602,702,802,402,902]
-19	380	0	4	0	0	46	54	[202,302,502,602,702,802,402,902]
-20	0	0	4	0	0	48	56	[202,302,502,602,702,802,402,902]
+A_INT_id	A_LONG_upgrade_cost	A_LONG_refine_cost	A_INT_affix_count	A_INT_upgrade_permille	A_INT_new_affix_permille	S_INT_refine_min_permille	S_INT_refine_max_permille	A_ARR_allowed_attributes	S_ARR_new_affix_rates	S_ARR_attribute_weights
+cs	cs	cs	cs	cs	cs	s	s	cs	s	s
+int	long	long	int	int	int	int	int	int[]	int[]	TypIDVal[]
+CfgID	UpgradeCost	RefineCost	AffixCount	UpgradePermille	NewAffixPermille	RefineMinPermille	RefineMaxPermille	AllowedAttributes	NewAffixRates	AttributeWeights
+id	upgrade_cost	refine_cost	affix_count	upgrade_permille	new_affix_permille	refine_min_permille	refine_max_permille	allowed_attributes	new_affix_rates	attribute_weights
+										TypIDVal_P_cspb
+魂玉等级	当前等级升至下个配置等级的玉髓费用，最高等级为0	停用，填 0。洗练消耗一枚材料魂玉	本等级词条数量上限，洗练可新增词条	停用，填 0。升级仅增强本玉的固定战斗特效，不改变数值词条	停用，填 0。升级不新增词条	洗练随机数值下限，含边界，玉蕴按 10 倍计算	洗练随机数值上限，含边界，玉蕴按 10 倍计算	本等级可洗练的千分比属性 BuffCfg.id，同一枚魂玉不重复	洗练开新词条千分比概率，按已有词条数索引（[开第2条,开第3条,开第4条]）	各属性洗练权重 (Typ=buff; Id=BuffCfg.id; Val=重置权重; Pro=开新词条权重，0沿用Val)
+										
+										
+1	20	0	1	0	0	10	18	[202,302,502,602,702,802,402,902]	[]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+2	40	0	1	0	0	12	20	[202,302,502,602,702,802,402,902]	[]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+3	60	0	1	0	0	14	22	[202,302,502,602,702,802,402,902]	[]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+4	80	0	1	0	0	16	24	[202,302,502,602,702,802,402,902]	[]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+5	100	0	2	0	0	18	26	[202,302,502,602,702,802,402,902]	[80]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+6	120	0	2	0	0	20	28	[202,302,502,602,702,802,402,902]	[80]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+7	140	0	2	0	0	22	30	[202,302,502,602,702,802,402,902]	[80]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+8	160	0	2	0	0	24	32	[202,302,502,602,702,802,402,902]	[80]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+9	180	0	2	0	0	26	34	[202,302,502,602,702,802,402,902]	[80]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+10	200	0	3	0	0	28	36	[202,302,502,602,702,802,402,902]	[80,35]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+11	220	0	3	0	0	30	38	[202,302,502,602,702,802,402,902]	[80,35]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+12	240	0	3	0	0	32	40	[202,302,502,602,702,802,402,902]	[80,35]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+13	260	0	3	0	0	34	42	[202,302,502,602,702,802,402,902]	[80,35]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+14	280	0	3	0	0	36	44	[202,302,502,602,702,802,402,902]	[80,35]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+15	300	0	4	0	0	38	46	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+16	320	0	4	0	0	40	48	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+17	340	0	4	0	0	42	50	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+18	360	0	4	0	0	44	52	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+19	380	0	4	0	0	46	54	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]
+20	0	0	4	0	0	48	56	[202,302,502,602,702,802,402,902]	[80,35,15]	[{"typ":"buff","id":202,"val":100,"pro":100},{"typ":"buff","id":302,"val":100,"pro":100},{"typ":"buff","id":502,"val":100,"pro":100},{"typ":"buff","id":602,"val":100,"pro":100},{"typ":"buff","id":702,"val":100,"pro":100},{"typ":"buff","id":802,"val":100,"pro":100},{"typ":"buff","id":402,"val":100,"pro":100},{"typ":"buff","id":902,"val":8,"pro":4}]

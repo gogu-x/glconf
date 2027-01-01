@@ -1,0 +1,23 @@
+S_INT_id	S_INT_zone_min_realm	S_STR_point_kind	S_INT_base_kill_reward_id	S_LONG_base_kill_reward_count	S_INT_spawn_chance_permille	S_INT_pity_spawn_max	S_ARR_tier_weights	S_INT_highlight_upgrade_permille	S_INT_pity_gold_max	S_INT_wood_main_pool_id	S_INT_jade_main_pool_id	S_INT_gold_main_pool_id	S_INT_divine_main_pool_id	S_INT_sub_pool_id	S_INT_crit_chance_permille
+s	s	s	s	s	s	s	s	s	s	s	s	s	s	s	s
+int	int	string	int	long	int	int	int[]	int	int	int	int	int	int	int	int
+CfgID	ZoneMinRealm	PointKind	BaseKillRewardID	BaseKillRewardCount	SpawnChancePermille	PitySpawnMax	TierWeights	HighlightUpgradePermille	PityGoldMax	WoodMainPoolID	JadeMainPoolID	GoldMainPoolID	DivineMainPoolID	SubPoolID	CritChancePermille
+id	zone_min_realm	point_kind	base_kill_reward_id	base_kill_reward_count	spawn_chance_permille	pity_spawn_max	tier_weights	highlight_upgrade_permille	pity_gold_max	wood_main_pool_id	jade_main_pool_id	gold_main_pool_id	divine_main_pool_id	sub_pool_id	crit_chance_permille
+															
+配置编号	对应秘境大区最低境界 RealmMapCfg.min_realm_id	击杀点位类型：monster 或 boss	击杀保底基础奖励物品ID（ItemCfg.id），0表示不直发	击杀保底基础奖励数量	个人专属宝箱基础爆率（千分比）	个人连续未爆箱保底必爆次数	四档宝箱基础权重[青木,玄玉,鎏金,鸿蒙]	触发战斗高光时的宝箱升阶概率（千分比）	个人未出鎏金及以上宝箱保底次数	青木灵匣主掉落池ID	玄玉宝匣主掉落池ID	鎏金仙匣主掉落池ID	鸿蒙神匣主掉落池ID	宝箱副掉落材料池ID	开箱触发机缘暴击的基础概率（千分比）
+															
+															
+101	0	monster	2001	15	550	2	[560,320,105,15]	300	6	101	102	103	104	109	120
+102	0	boss	2001	45	1000	1	[0,450,430,120]	450	3	101	102	103	104	109	220
+201	3	monster	2001	20	550	2	[540,330,110,20]	300	6	201	202	203	204	209	125
+202	3	boss	2001	60	1000	1	[0,420,440,140]	450	3	201	202	203	204	209	230
+301	5	monster	2001	28	580	2	[520,340,115,25]	320	6	301	302	303	304	309	130
+302	5	boss	2001	80	1000	1	[0,390,450,160]	450	3	301	302	303	304	309	240
+401	8	monster	2001	36	580	2	[500,350,120,30]	320	6	401	402	403	404	409	135
+402	8	boss	2001	100	1000	1	[0,360,460,180]	480	3	401	402	403	404	409	250
+501	11	monster	2001	45	600	2	[480,355,130,35]	340	5	501	502	503	504	509	140
+502	11	boss	2001	125	1000	1	[0,330,470,200]	480	3	501	502	503	504	509	260
+601	14	monster	2001	55	600	2	[460,360,140,40]	350	5	601	602	603	604	609	145
+602	14	boss	2001	150	1000	1	[0,300,480,220]	500	3	601	602	603	604	609	270
+701	17	monster	2001	65	620	2	[440,365,150,45]	360	5	701	702	703	704	709	150
+702	17	boss	2001	180	1000	1	[0,270,480,250]	500	3	701	702	703	704	709	280

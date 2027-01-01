@@ -1,33 +1,33 @@
-S_INT_id	S_STR_realm_id	S_INT_layout_id	S_INT_center_x	S_INT_center_y	S_INT_initial_radius	S_INT_reveal_radius	S_INT_chest_radius	S_STR_require_boss_realm_id	S_INT_min_realm_id
-s	s	s	s	s	s	s	s	s	s
-int	string	int	int	int	int	int	int	string	int
-CfgID	RealmID	LayoutID	CenterX	CenterY	InitialRadius	RevealRadius	ChestRadius	RequireBossRealmID	MinRealmID
-id	realm_id	layout_id	center_x	center_y	initial_radius	reveal_radius	chest_radius	require_boss_realm_id	min_realm_id
-
-配置编号	秘境入口，对应世界地图节点	秘境布点方案	起始横坐标	起始纵坐标	初始视野半径	战胜后揭示怪物半径	战胜后发现宝箱半径	解锁需击败的前置入口首领，空为无需前置	最低修为境界编号，0 为不限
-
-
-1	qingyun	2	512	510	186	191	132		5
-2	cloud	4	512	510	186	191	132		11
-3	ice	3	512	510	186	191	132		14
-4	sword	5	512	510	186	191	132		17
-5	autumn	6	512	510	186	191	132	bamboo	8
-6	bamboo	1	512	510	186	191	132		0
-7	east	7	512	510	186	191	132		3
-8	well	8	512	510	186	191	132		0
-9	sea_cliff	9	512	510	186	191	132		3
-10	lake	10	512	510	186	191	132		3
-11	cliff	11	512	510	186	191	132		5
-12	shore	12	512	510	186	191	132		3
-13	grove	13	512	510	186	191	132		0
-14	island	14	512	510	186	191	132		3
-15	west_river	15	512	510	186	191	132	bamboo	8
-16	ridge	16	512	510	186	191	132		5
-17	maple	17	512	510	186	191	132	bamboo	8
-18	southwest	18	512	510	186	191	132	bamboo	8
-19	riverwell	19	512	510	186	191	132		0
-20	south	20	512	510	186	191	132		0
-21	snowgate	21	512	510	186	191	132		14
-22	northwell	22	512	510	186	191	132		11
-23	goldcave	23	512	510	186	191	132		17
-24	central	24	512	510	186	191	132		5
+S_INT_id	S_STR_realm_id	S_INT_layout_id	S_INT_center_x	S_INT_center_y	S_INT_initial_radius	S_INT_reveal_radius	S_INT_chest_radius	S_STR_require_boss_realm_id	S_INT_min_realm_id	S_ARR_multi_entry_costs	S_ARR_monster_bonus_drops	S_ARR_boss_bonus_drops
+s	s	s	s	s	s	s	s	s	s	s	s	s
+int	string	int	int	int	int	int	int	string	int	TypIDVal[]	TypIDVal[]	TypIDVal[]
+CfgID	RealmID	LayoutID	CenterX	CenterY	InitialRadius	RevealRadius	ChestRadius	RequireBossRealmID	MinRealmID	MultiEntryCosts	MonsterBonusDrops	BossBonusDrops
+id	realm_id	layout_id	center_x	center_y	initial_radius	reveal_radius	chest_radius	require_boss_realm_id	min_realm_id	multi_entry_costs	monster_bonus_drops	boss_bonus_drops
+										TypIDVal_P_cspb	TypIDVal_P_cspb	TypIDVal_P_cspb
+配置编号	秘境入口，对应世界地图节点	秘境布点方案	起始横坐标	起始纵坐标	初始视野半径	战胜后揭示怪物半径	战胜后发现宝箱半径	解锁需击败的前置入口首领，空为无需前置	最低修为境界编号，0 为不限	多人秘境每次进入消耗列表 (Typ=item; Id=ItemCfg.id; Val=数量)，空数组 [] 为免费进入	普通秘境击败普通怪时的额外随机掉落列表 (Typ=item; Id=ItemCfg.id; Val=数量; Pro=千分比概率 1~1000)，空数组 [] 为无额外掉落	普通秘境击败首领时的额外随机掉落列表 (Typ=item; Id=ItemCfg.id; Val=数量; Pro=千分比概率 1~1000)，空数组 [] 为无额外掉落
+												
+												
+1	qingyun	2	512	510	186	191	132		5	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+2	cloud	4	512	510	186	191	132		11	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+3	ice	3	512	510	186	191	132		14	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+4	sword	5	512	510	186	191	132		17	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+5	autumn	6	512	510	186	191	132	bamboo	8	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+6	bamboo	1	512	510	186	191	132		0	[]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+7	east	7	512	510	186	191	132		3	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+8	well	8	512	510	186	191	132		0	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+9	sea_cliff	9	512	510	186	191	132		3	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+10	lake	10	512	510	186	191	132		3	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+11	cliff	11	512	510	186	191	132		5	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+12	shore	12	512	510	186	191	132		3	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+13	grove	13	512	510	186	191	132		0	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+14	island	14	512	510	186	191	132		3	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+15	west_river	15	512	510	186	191	132	bamboo	8	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+16	ridge	16	512	510	186	191	132		5	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+17	maple	17	512	510	186	191	132	bamboo	8	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+18	southwest	18	512	510	186	191	132	bamboo	8	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
+19	riverwell	19	512	510	186	191	132		0	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+20	south	20	512	510	186	191	132		0	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":120}]	[{"typ":"item","id":8001,"val":1,"pro":500}]
+21	snowgate	21	512	510	186	191	132		14	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+22	northwell	22	512	510	186	191	132		11	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+23	goldcave	23	512	510	186	191	132		17	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":180}]	[{"typ":"item","id":8001,"val":1,"pro":1000}]
+24	central	24	512	510	186	191	132		5	[{"typ":"item","id":8001,"val":1,"pro":0}]	[{"typ":"item","id":8001,"val":1,"pro":150}]	[{"typ":"item","id":8001,"val":1,"pro":700}]
